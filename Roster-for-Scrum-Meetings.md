@@ -4,8 +4,8 @@ Since we will be talking about some technical stuff in our scrum meetings and al
 
 ## Roster
 
-* Mon - Sohail
-* Tue - Sohail
-* Wed - Salman
-* Thu - Salman
-* Fri - Aditya
+* Mon - Sohail Mohammed
+* Tue - Sohail Mohammed
+* Wed - Salman Shaik
+* Thu - Aditya Binge
+* Fri - Manoj Mullapudi
