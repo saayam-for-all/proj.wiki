@@ -8,6 +8,19 @@ This page is designed to document the minutes of our weekly Project Management t
 ## Table of Contents  
 - Every Monday at 2 PM PST our Project Management meeting is scheduled.   
 
+
+---
+
+<details>
+<summary>Meeting - 08/25/2025</summary>
+
+### Date & Time:  
+- 2PM PST  
+
+### Meeting Lead:  
+- Manoj Mullapudi
+
+
 ---
 
 <details>
