@@ -68,7 +68,8 @@ Action → Mobile Team PMs and leads to provide requested data to QA team.
 ## Table of Contents  
 - Every Monday at 2 PM PST our Project Management meeting is scheduled.   
 
-
+</details>
+---
 
 <details>
 <summary>Meeting - 08/25/2025</summary>
