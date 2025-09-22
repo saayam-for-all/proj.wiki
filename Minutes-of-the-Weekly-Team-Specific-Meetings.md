@@ -17,48 +17,50 @@ This page is designed to document the minutes of our weekly Project Management t
 
 Date: 22-Sep-2025
 
-Attendees: Project Managers, QA Team, Mobile Team, Security, Product Management, 
-Absentees: WebApp Team, ML Team, Business Analytics representatives
+### Attendees: Project Managers, QA Team, Mobile Team, Security, Product Management, 
+### Absentees: WebApp Team, ML Team, Business Analytics representatives
 
-Key Points & Action Items:
+### Key Points & Action Items:
 
-MoM Documentation
+### MoM Documentation
 
 All Project Managers must record MoM in a single page within their respective repositories (similar to ML repo structure).
 
 Do not create separate pages for weekly meetings.
 
-Clean up existing wiki folders:
+### Clean up existing wiki folders:
 
 Move individual MoM pages into a consolidated single-page format.
 
 Remove older entries when the page becomes too large.
 
-Team Participation
+### Team Participation
 
 WebApp Team: No representatives joined the call. Action required → Update and maintain MoM regularly.
 
 Other Project Managers: Ensure MoM pages in repos are updated and aligned with the above structure.
 
-MVP 1.0 Preparation
+### MVP 1.0 Preparation
 
 All teams must work on collecting critical tasks for MVP 1.0.
 
 Create dummy tasks (either in Project repo or Project Management repo) to outline and track critical activities.
 
-CICD Pipeline Discussion
+### CICD Pipeline Discussion
 
 Anisha Kaul to connect with Special Team and ML Team regarding CICD pipeline requirements.
 
 Anisha will also coordinate with Shilpesh and other PMs for alignment.
 
-ML Team Updates
+
+### ML Team Updates
 
 ML team members absent in call (@~Aryan Wagh, @~Shreeyash Kulkarni, @~Jayesh Parab, @~Aaditi Talawdekar).
 
 Action → ML team to connect with Anisha Kaul to provide the required data.
 
-QA & Mobile Team Collaboration
+
+### QA & Mobile Team Collaboration
 
 Sharanya (QA Team) requested data from Mobile Team.
 
