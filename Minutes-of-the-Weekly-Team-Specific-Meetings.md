@@ -15,10 +15,10 @@ This page is designed to document the minutes of our weekly Project Management t
 - Manoj Mullapudi
 
 
-Date: 22-Sep-2025
+### Date: 22-Sep-2025
 
-### Attendees: Project Managers, QA Team, Mobile Team, Security, Product Management, 
-### Absentees: WebApp Team, ML Team, Business Analytics representatives
+Attendees: Project Managers, QA Team, Mobile Team, Security, Product Management, 
+Absentees: WebApp Team, ML Team, Business Analytics representatives
 
 ### Key Points & Action Items:
 
@@ -28,11 +28,13 @@ All Project Managers must record MoM in a single page within their respective re
 
 Do not create separate pages for weekly meetings.
 
+
 ### Clean up existing wiki folders:
 
 Move individual MoM pages into a consolidated single-page format.
 
 Remove older entries when the page becomes too large.
+
 
 ### Team Participation
 
@@ -40,11 +42,13 @@ WebApp Team: No representatives joined the call. Action required → Update and 
 
 Other Project Managers: Ensure MoM pages in repos are updated and aligned with the above structure.
 
+
 ### MVP 1.0 Preparation
 
 All teams must work on collecting critical tasks for MVP 1.0.
 
 Create dummy tasks (either in Project repo or Project Management repo) to outline and track critical activities.
+
 
 ### CICD Pipeline Discussion
 
