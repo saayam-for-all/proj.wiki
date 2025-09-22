@@ -6,7 +6,7 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
-<summary>Meeting - 08/25/2025</summary>
+<summary>Meeting - 09/22/2025</summary>
 
 ### Date & Time:  
 - 2PM PST  
@@ -17,8 +17,8 @@ This page is designed to document the minutes of our weekly Project Management t
 
 Date: 22-Sep-2025
 
-Attendees: Project Managers, QA Team, Mobile Team, ML Team (partial)
-Absentees: WebApp Team, ML Team representatives (Aryan Wagh, Shreeyash Kulkarni, Jayesh Parab, Aaditi Talawdekar)
+Attendees: Project Managers, QA Team, Mobile Team, Security, Product Management, 
+Absentees: WebApp Team, ML Team, Business Analytics representatives
 
 Key Points & Action Items:
 
@@ -69,7 +69,6 @@ Action → Mobile Team PMs and leads to provide requested data to QA team.
 - Every Monday at 2 PM PST our Project Management meeting is scheduled.   
 
 
----
 
 <details>
 <summary>Meeting - 08/25/2025</summary>
