@@ -15,7 +15,6 @@ This page is designed to document the minutes of our weekly Project Management t
 - Manoj Mullapudi
 
 
----
 Date: 22-Sep-2025
 
 Attendees: Project Managers, QA Team, Mobile Team, ML Team (partial)
@@ -65,7 +64,6 @@ Sharanya (QA Team) requested data from Mobile Team.
 
 Action → Mobile Team PMs and leads to provide requested data to QA team.
 
----
 
 ## Table of Contents  
 - Every Monday at 2 PM PST our Project Management meeting is scheduled.   
