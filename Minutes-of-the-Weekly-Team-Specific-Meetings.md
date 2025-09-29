@@ -5,7 +5,6 @@ This page is designed to document the minutes of our weekly Project Management t
 
 ---
 
----
 </details>
 
 Date: 09/29/2025
