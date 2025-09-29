@@ -8,6 +8,109 @@ This page is designed to document the minutes of our weekly Project Management t
 <details>
 <summary>Meeting - 09/29/2025</summary>
 
+### Type: Weekly PM & Team Sync Meeting
+### Purpose: Review progress across all verticals, identify critical tasks for MVP 1.0, and align next steps.
+
+### Attendance
+
+- Present
+Project Managers and representatives from WebApp, Mobile App, QA, Gen AI, Spatial, UX, Database, and Marketing teams.
+
+### Unable to Attend
+
+The following members informed in advance that they could not join today’s meeting due to various reasons:
+
+- Atharva Dale
+- Bhavana
+- Aditya Singh Naga
+- Pallavi Khabale
+- Kunj Patel
+- Sai Sreenivas Reddy
+- Kruthika Vekariya
+- Gianni Tamayo
+- Surajit Patra
+
+### Web Application
+- Representative(s): Deepak (New Join)
+- Deepak has joined the WebApp track and is actively working to identify and list all critical tasks required for the MVP 1.0 release.
+- Next Steps: 
+* Collaborate with other PMs to finalize and prioritize the MVP 1.0 task list.
+* Assign clear ownership and track progress closely.
+
+### Mobile Application
+- Representative(s): Abhishek (New Join)
+- Abhishek will conduct regular team-level meetings without fail to ensure alignment and progress.
+- Next Steps:
+* Coordinate with other PMs to define a weekly meeting cadence.
+* Track and report blockers promptly.
+
+### Quality Assurance (QA)
+-  Representative(s): Sharanya
+- Additional PM support is required to manage the QA workload and ensure thorough testing before MVP release. @manoj is going to assign new PMs
+
+### Business Analysis
+- Representative(s): Nikhil (New Join)
+- Will track and monitor ongoing issues across modules and maintain visibility into blockers affecting delivery timelines.
+
+### Gen AI
+- Representative(s): Rajnandini
+- Tracking all critical tasks to ensure smooth progress toward MVP 1.0 deliverables.
+
+### Pre-ML
+- Representative(s): Dishank (New Join)
+- No active PMs joined the call.
+- Action Required:
+* Follow up with the Pre-ML team to confirm current status and define next steps.
+
+### Spatial
+- Representative(s): Anusha & Dhruv
+- Working under Rao’s guidance to close critical tasks.
+- Proactively removing inactive members to improve execution efficiency.
+
+### UX & Design
+- Representative(s): Devansh 
+- Focused on page design and visual aesthetics for the Web App.
+- Next phase: extend design reviews to the Mobile App. Devansh is leading the effort to identify and remove inactive users.
+
+### Database
+- Representative(s): Ashutosh 
+- Actively removing inactive members.
+- Next Step: Connect with Pallavi to identify critical tasks and monitor them closely until closure.
+
+### Security
+- Representative(s): Amrapali Milind Waghmare
+- A duplicate security project was mistakenly created — needs to be deleted immediately. 
+- All related security issues must be migrated to the main MVP 1.0 tracker for unified visibility.
+
+### Marketing
+- Representative(s): Saketh
+- Saketh collaborated with Pranitha on Mr. Rao’s IIT conference ID card.
+- Marketing team facing bandwidth challenges in reaching ~9,000 collaborators. A dedicated marketing email has been created (thanks to Anmol).
+- Next Steps:
+* Recruit more contributors to support outreach.
+* Build a reliable contact database for key stakeholders.
+
+### Backend Team
+- Representative(s): –
+- Status: No representatives joined the call.
+- Action Required: Share updates in the group to maintain visibility on backend progress.
+
+### Volunteer Microservices
+- Representative(s): –
+- Status: No representatives joined the call.
+- Action Required: Share updates in the group.
+
+### Volunteer Org Microservices
+- Representative(s): –
+- Status: No representatives joined the call.
+- Action Required: Share updates in the group.
+
+### DevSecOps
+- Representative(s): –
+- Status: No representatives joined the call.
+- Action Required: Share updates in the group.
+
+
 </details>
 
 
