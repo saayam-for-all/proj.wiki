@@ -8,6 +8,8 @@ This page is designed to document the minutes of our weekly Project Management t
 </details>
 
 <summary>Meeting - 09/29/2025</summary>
+
+
 Type: Weekly PM & Team Sync Meeting
 Purpose: Review progress across all verticals, identify critical tasks for MVP 1.0, and align next steps.
 
