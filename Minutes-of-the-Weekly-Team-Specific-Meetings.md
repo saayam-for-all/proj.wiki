@@ -11,7 +11,61 @@ This page is designed to document the minutes of our weekly Project Management t
 ### Type: Weekly PM & Team Sync Meeting
 ### Purpose: Review progress across all verticals, identify critical tasks for MVP 1.0, and align next steps.
 
+## Attendance
+- Present: Representatives from Mobile App, Product Management, Generative AI, Predictive ML, Spatial, Business Analysis, and Database teams.
+- Not Represented: Web App, DevSecOps, UX, QA. 
 
+## Unable to Attend: 
+- Ashutosh (database)
+
+## Mobile Application
+- Representative(s): Abhishek, Sanskar
+- Status: Project progressing smoothly. The team resolved earlier coordination issues around internal meetings and is actively collaborating with the QA team for testing newly identified tasks.
+- Next Steps:
+* Continue regular syncs with QA to close pending test cases.
+* Report any blockers to the PM group channel for quick resolution.
+
+## Product Management
+- Representative(s): Surajith and team
+- Status: Working on dashboard modifications and MVP 1.0-related tasks. Coordination continues with other teams for dependency management.
+- Next Steps:
+* Finalize dashboard updates and circulate progress summary by next meeting.
+* Share inputs with BA team to unblock pending analysis items.
+
+## Generative AI
+- Representative(s): Prashanna Prasai
+- Status: All assigned tasks are progressing smoothly; no issues reported.
+- Next Steps:
+* Maintain progress tracking for MVP deliverables.
+* Prepare brief demo or summary update for the next PM review call.
+
+## Predictive ML
+- Representative(s): Aryan
+- Status: Team evaluating integration of the Volunteer Org Microservice into the Predictive ML module. Currently awaiting additional Project Manager involvement.
+- Action Required:
+* Identify dedicated PMs to support Predictive ML and ensure merge feasibility review.
+* Update status after consultation with PM group.
+
+## Spatial Team
+- Representative(s): Shilpesh, Dhruv, Anusha
+- Status: Everything on track and working smoothly toward the MVP 1.0 release.
+- Next Steps:
+* Continue regular syncs to ensure on-time delivery.
+* Highlight any blockers or cross-functional dependencies in the next PM call.
+
+## Business Analysis (BA)
+- Representative(s): Nikhil Rajavarthanan
+- Status: Awaiting updates from Product Management to proceed with follow-up analysis activities.
+- Action Required:
+* Product Management to share required details by mid-week.
+* Nikhil to resume BA documentation once dependencies are resolved.
+
+
+## Action Items Summary
+- Product Management to connect with BA team to unblock analysis tasks.
+- Predictive ML to identify PMs and plan integration of Volunteer Org Micro.
+- Mobile App and QA teams to complete testing on new tasks.
+- Ensure representation from Web App, DevSecOps, UX, QA, and Product Management in the next meeting.
 
 </details>
 
