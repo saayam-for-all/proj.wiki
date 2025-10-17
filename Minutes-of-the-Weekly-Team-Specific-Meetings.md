@@ -4,6 +4,99 @@
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 ---
+<details>
+<summary><b>Meeting – 10/13/2025</b></summary>
+
+### **Type:** Weekly PM & Team Sync Meeting  
+### **Purpose:** Discussion led by Rao (on behalf of Manoj) to review PM roles, project structures, and MVP 1.0 priorities.
+
+---
+
+## **Attendance**
+- **Meeting Lead:** Rao (covering for Manoj Mullapudi)  
+- **Present:** Project Managers and team representatives
+
+---
+
+## **Project Managers Group Clean-up**
+- Current PM group includes ~189 members.  
+- **Action Required:** Conduct a poll to identify inactive members and clean up the group.  
+
+---
+
+## **Introductions & Orientation**
+- Rao inquired if any new Project Managers joined the group.  
+- Provided an overview of **Saayam’s mission**, PM responsibilities, and the use of GitHub for project management.  
+- **Reference Links:**  
+  - [Roles & Responsibilities](https://github.com/saayam-for-all/hr/wiki/Roles-&-Responsibilities)  
+  - [Saayam Portal](https://test-saayam.netlify.app/)  
+
+---
+
+## **PM Technical Awareness**
+- Rao emphasized the importance of basic technical understanding for PMs.  
+- Provided a high-level explanation of **product architecture**, including repositories, issue creation, and task assignments.  
+- **Reference:** [Team Leads & Contact Info](https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info)  
+
+---
+
+## **MVP 1.0 Focus**
+- Primary focus on **Web App** release for MVP 1.0; Mobile App to follow in later iterations.  
+- **Action Required:** Additional PMs needed for Web App and Volunteer Services projects.  
+
+---
+
+## **GitHub Workflow Demonstration**
+- Demonstrated issue management using a **Password Reset Page** example.  
+- Walked through **Access Hub** for repository access requests.  
+- Covered: assigning issues, commenting, labeling, linking to projects (e.g., *1.0 MVP Release*), and setting priorities, sizes, and timelines.  
+
+---
+
+## **Agile Methodology Overview**
+- Rao explained the difference between **SCRUM** and **KANBAN**.  
+- Saayam follows the **KANBAN** approach due to its volunteer-driven structure.  
+
+---
+
+## **Task Management**
+- Rao highlighted that **26 issues currently lack a status assignment**.  
+- **Action Required:** All PMs must ensure each issue is assigned a status.  
+
+---
+
+## **Project Assignment Protocol**
+- **Manoj** will assign PMs to projects.  
+- PMs interested in specific projects should express their preferences directly to Manoj.  
+
+---
+
+## **New Members**
+- **Preyashi Kothwala** added to the PM group.  
+- **Action Required:** Preyashi to review project groups on GitHub to identify her area of interest and join accordingly.  
+
+---
+
+## **Participant Questions**
+- **Pallavi Khabale:** Asked which project to join → advised to join a critical project.  
+- **Akshil Kumar:** Asked about suitable projects → Rao guided him through “SaayamForAll – Prod Meeting Notes” to explore available opportunities.  
+
+---
+
+## **Mobile App Update**
+- **Abhishek Gautam** provided a status update on the Mobile App team’s ongoing work and progress.  
+
+---
+
+## **Next Steps**
+- Conduct PM group clean-up poll.  
+- Update issues missing status.  
+- PMs to review projects and contact Manoj for assignments.  
+- Continue aligning efforts toward MVP 1.0 (Web App focus). 
+
+</details>
+
+---
 
 <details>
 <summary>Meeting - 10/06/2025</summary>
@@ -70,6 +163,7 @@ This page is designed to document the minutes of our weekly Project Management t
 </details>
 
 ---
+
 
 <details>
 <summary>Meeting - 09/29/2025</summary>
