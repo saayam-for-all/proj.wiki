@@ -7,158 +7,80 @@ This page is designed to document the minutes of our weekly Project Management t
 <details>
 <summary><b>Meeting – 10/27/2025</b></summary>
 
-<html>
-<body>
-<!--StartFragment--><p data-start="244" data-end="398"><strong data-start="244" data-end="253">Date:</strong> [Insert Date]<br data-start="267" data-end="270">
-<strong data-start="270" data-end="286">Facilitator:</strong> Satya Sai Manoj Mullapudi<br data-start="312" data-end="315">
-<strong data-start="315" data-end="332">Meeting Type:</strong> Weekly PM Sync<br data-start="347" data-end="350">
-<strong data-start="350" data-end="364">Attendees:</strong> Project Managers and Team Leads</p>
-<hr data-start="400" data-end="403">
-<h3 data-start="405" data-end="432"><strong data-start="409" data-end="432">1. Meeting Overview</strong></h3>
-<p data-start="433" data-end="677">The weekly Project Management meeting was conducted to review project updates, track ongoing work across domains, and identify areas requiring attention.<br data-start="586" data-end="589">
-Most PMs joined and shared their updates; a few teams are still awaiting PM assignments.</p>
-<hr data-start="679" data-end="682">
-<h3 data-start="684" data-end="712"><strong data-start="688" data-end="712">2. Team-Wise Updates</strong></h3>
-<h4 data-start="714" data-end="741"><strong data-start="719" data-end="741">🌐 Web Application</strong></h4>
-<ul data-start="742" data-end="933">
-<li data-start="742" data-end="819">
-<p data-start="744" data-end="819"><strong data-start="744" data-end="751">PM:</strong> Preyashi <em data-start="761" data-end="777">(newly joined)</em> – requires <strong data-start="789" data-end="816">guidance and onboarding</strong>.</p>
-</li>
-<li data-start="820" data-end="855">
-<p data-start="822" data-end="855"><strong data-start="822" data-end="836">Other PMs:</strong> None joined yet.</p>
-</li>
-<li data-start="856" data-end="933">
-<p data-start="858" data-end="933">Action: PMO to support Preyashi’s onboarding and assist with task handover.</p>
-</li>
-</ul>
-<h4 data-start="935" data-end="960"><strong data-start="940" data-end="960">🤖 Predictive ML</strong></h4>
-<ul data-start="961" data-end="1058">
-<li data-start="961" data-end="995">
-<p data-start="963" data-end="995">No PMs or team members joined.</p>
-</li>
-<li data-start="996" data-end="1058">
-<p data-start="998" data-end="1058">Action: Allocate PMs/volunteers to the Predictive ML domain.</p>
-</li>
-</ul>
-<h4 data-start="1060" data-end="1082"><strong data-start="1065" data-end="1082">🛡️ DevSecOps</strong></h4>
-<ul data-start="1083" data-end="1173">
-<li data-start="1083" data-end="1119">
-<p data-start="1085" data-end="1119">No active members or PMs joined.</p>
-</li>
-<li data-start="1120" data-end="1173">
-<p data-start="1122" data-end="1173">Action: Identify new PMs/volunteers for this track.</p>
-</li>
-</ul>
-<h4 data-start="1175" data-end="1205"><strong data-start="1180" data-end="1205">📦 Product Management</strong></h4>
-<ul data-start="1206" data-end="1305">
-<li data-start="1206" data-end="1236">
-<p data-start="1208" data-end="1236">No participation from PMs.</p>
-</li>
-<li data-start="1237" data-end="1305">
-<p data-start="1239" data-end="1305">Action: PMO to review pending assignments and onboard new members.</p>
-</li>
-</ul>
-<hr data-start="1307" data-end="1310">
-<h3 data-start="1312" data-end="1346"><strong data-start="1316" data-end="1346">3. Domain Progress Updates</strong></h3>
-<h4 data-start="1348" data-end="1366"><strong data-start="1353" data-end="1366">🧠 Gen AI</strong></h4>
-<ul data-start="1367" data-end="1542">
-<li data-start="1367" data-end="1389">
-<p data-start="1369" data-end="1389"><strong data-start="1369" data-end="1378">Lead:</strong> Abhishek</p>
-</li>
-<li data-start="1390" data-end="1449">
-<p data-start="1392" data-end="1449">Observed <strong data-start="1401" data-end="1428">5 issues without status</strong> in GitHub tracker.</p>
-</li>
-<li data-start="1450" data-end="1542">
-<p data-start="1452" data-end="1542"><strong data-start="1452" data-end="1463">Action:</strong> Abhishek and team will update all issues with proper status tags by next sync.</p>
-</li>
-</ul>
-<h4 data-start="1544" data-end="1574"><strong data-start="1549" data-end="1574">📱 Mobile Application</strong></h4>
-<ul data-start="1575" data-end="1674">
-<li data-start="1575" data-end="1604">
-<p data-start="1577" data-end="1604"><strong data-start="1577" data-end="1586">Lead:</strong> Abhishek’s team</p>
-</li>
-<li data-start="1605" data-end="1650">
-<p data-start="1607" data-end="1650">Working on <strong data-start="1618" data-end="1647">191-country field section</strong>.</p>
-</li>
-<li data-start="1651" data-end="1674">
-<p data-start="1653" data-end="1674">No blockers reported.</p>
-</li>
-</ul>
-<h4 data-start="1676" data-end="1710"><strong data-start="1681" data-end="1710">🧪 Quality Assurance (QA)</strong></h4>
-<ul data-start="1711" data-end="1780">
-<li data-start="1711" data-end="1733">
-<p data-start="1713" data-end="1733"><strong data-start="1713" data-end="1722">Lead:</strong> Sharanya</p>
-</li>
-<li data-start="1734" data-end="1780">
-<p data-start="1736" data-end="1780"><strong data-start="1736" data-end="1747">Status:</strong> On track and progressing well.</p>
-</li>
-</ul>
-<h4 data-start="1782" data-end="1801"><strong data-start="1787" data-end="1801">⚙️ Backend</strong></h4>
-<ul data-start="1802" data-end="1968">
-<li data-start="1802" data-end="1840">
-<p data-start="1804" data-end="1840"><strong data-start="1804" data-end="1813">Lead:</strong> Kaushik <em data-start="1822" data-end="1838">(newly joined)</em></p>
-</li>
-<li data-start="1841" data-end="1878">
-<p data-start="1843" data-end="1878">No other PMs joined this session.</p>
-</li>
-<li data-start="1879" data-end="1968">
-<p data-start="1881" data-end="1968"><strong data-start="1881" data-end="1892">Action:</strong> Kaushik to post updates in the PM group and sync with development progress.</p>
-</li>
-</ul>
-<h4 data-start="1970" data-end="1990"><strong data-start="1975" data-end="1990">🗺️ Spatial</strong></h4>
-<ul data-start="1991" data-end="2117">
-<li data-start="1991" data-end="2013">
-<p data-start="1993" data-end="2013"><strong data-start="1993" data-end="2002">Lead:</strong> Shilpesh</p>
-</li>
-<li data-start="2014" data-end="2097">
-<p data-start="2016" data-end="2097">Coordinating with <strong data-start="2034" data-end="2045">DB team</strong> on changes related to <strong data-start="2068" data-end="2094">Location table columns</strong>.</p>
-</li>
-<li data-start="2098" data-end="2117">
-<p data-start="2100" data-end="2117">Work in progress.</p>
-</li>
-</ul>
-<h4 data-start="2119" data-end="2153"><strong data-start="2124" data-end="2153">📊 Business Analysis (BA)</strong></h4>
-<ul data-start="2154" data-end="2311">
-<li data-start="2154" data-end="2174">
-<p data-start="2156" data-end="2174"><strong data-start="2156" data-end="2165">Lead:</strong> Nikhil</p>
-</li>
-<li data-start="2175" data-end="2205">
-<p data-start="2177" data-end="2205">Requires <strong data-start="2186" data-end="2202">Admin access</strong>.</p>
-</li>
-<li data-start="2206" data-end="2256">
-<p data-start="2208" data-end="2256">Currently working on <strong data-start="2229" data-end="2247">Music category</strong> tasks.</p>
-</li>
-<li data-start="2257" data-end="2311">
-<p data-start="2259" data-end="2311"><strong data-start="2259" data-end="2270">Action:</strong> Admin team to provide access privileges.</p>
-</li>
-</ul>
-<h4 data-start="2313" data-end="2330"><strong data-start="2318" data-end="2330">🎨 UX/UI</strong></h4>
-<ul data-start="2331" data-end="2563">
-<li data-start="2331" data-end="2352">
-<p data-start="2333" data-end="2352"><strong data-start="2333" data-end="2342">Lead:</strong> Devansh</p>
-</li>
-<li data-start="2353" data-end="2383">
-<p data-start="2355" data-end="2383">Working on <strong data-start="2366" data-end="2380">dashboards</strong>.</p>
-</li>
-<li data-start="2384" data-end="2494">
-<p data-start="2386" data-end="2494">The <strong data-start="2390" data-end="2429">team member responsible for banners</strong> has moved out or is about to; searching for a <strong data-start="2476" data-end="2491">replacement</strong>.</p>
-</li>
-<li data-start="2495" data-end="2563">
-<p data-start="2497" data-end="2563"><strong data-start="2497" data-end="2508">Action:</strong> Identify new volunteer for banner-related design work.</p>
-</li>
-</ul>
-<hr data-start="2565" data-end="2568">
-<h3 data-start="2570" data-end="2622"><strong data-start="2574" data-end="2622">4. Resource Allocation / Pending Assignments</strong></h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Name | Status / Notes
--- | --
-Siddhant | Waiting for project (assigned to DB).
-Sumedh Ghushe | Waiting for project.
-Ushasree | Waiting for project.
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+# Date: 10/27/2025
+# Facilitator: Satya Sai Manoj Mullapudi
+# Meeting Type: Weekly PM Sync
+# Attendees: Project Managers
+
+## 1. Meeting Overview
+
+The weekly Project Management meeting was conducted to review project updates, track ongoing work across domains, and identify areas requiring attention.
+Most PMs joined and shared their updates; a few teams are still awaiting PM assignments.
+
+2. Team-Wise Updates
+
+## Web Application
+- PM: Preyashi (newly joined) – requires guidance and onboarding.
+- Other PMs: None joined yet, please share the updates
+- Action item 1: Other PMs please support Preyashi’s with basic understanding & distribute the work. 
+- Action item 2: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Predictive ML
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## DevSecOps
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Product Management
+- No PMs joined.
+- Action item 1: Please work with Nikhil in BA team on Music help category 
+- Action item 2: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Gen AI
+- PM : Aakash 
+- Observed 5 issues without status in GitHub tracker.
+- Action item 1: Abhishek and team will update all issues with proper status tags by next sync.
+- Action item 2: All other PMs Please share your respective updates in the group 
+
+## Mobile Application
+- PM: Abhishek’s team
+- Working on 191-country field section.
+- No blockers reported.
+
+## Quality Assurance (QA)
+- PM : Sharanya
+- Status: On track and progressing well. Completed with Architecture flow diagram 
+
+## Backend
+- PM: Kaushik (newly joined)
+- No other PMs joined this session.
+- Action: Kaushik to post updates in the PM group and sync with development progress.
+
+## Spatial
+
+- PM: Shilpesh
+- Coordinating with DB team on changes related to Location table columns headers based on Rao's inputs after 1st demo.
+
+## Business Analysis (BA)
+- PM: Nikhil
+- Requires Admin access, please connect with Rishitha or Teja to get the group admin access 
+- Action item:Please join the Product Management team group as well to get suggestions and help on Music category tasks.
+- Action on HR: Provide the Admin access to Nikhil for BA group 
+ 
+## UX/UI
+- PM: Devansh
+- Working on dashboards.
+- The team member responsible for banners has moved out or is about to; searching for a replacement.
+- Action: Identify new volunteer for banner-related design work.
+
+3. Resource Allocation / Pending Assignments
+- Siddhant	Waiting for project (assigned to DB).
+- Sumedh Ghushe	Waiting for project.
+- Ushasree	Waiting for project.
+
 
 
 </details>
