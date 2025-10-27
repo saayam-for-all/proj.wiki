@@ -5,7 +5,7 @@ This page is designed to document the minutes of our weekly Project Management t
 
 ---
 <details>
-<summary><b>Meeting – 10/13/2025</b></summary>
+<summary><b>Meeting – 10/27/2025</b></summary>
 
 <html>
 <body>
