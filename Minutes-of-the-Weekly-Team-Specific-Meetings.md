@@ -18,7 +18,7 @@ This page is designed to document the minutes of our weekly Project Management t
 The weekly Project Management meeting was conducted to review project updates, track ongoing work across domains, and identify areas requiring attention.
 Most PMs joined and shared their updates; a few teams are still awaiting PM assignments.
 
-2. Team-Wise Updates
+## 2. Team-Wise Updates
 
 ## Web Application
 - PM: Preyashi (newly joined) – requires guidance and onboarding.
@@ -76,7 +76,7 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 - The team member responsible for banners has moved out or is about to; searching for a replacement.
 - Action: Identify new volunteer for banner-related design work.
 
-3. Resource Allocation / Pending Assignments
+## 3. Resource Allocation / Pending Assignments
 - Siddhant	Waiting for project (assigned to DB).
 - Sumedh Ghushe	Waiting for project.
 - Ushasree	Waiting for project.
