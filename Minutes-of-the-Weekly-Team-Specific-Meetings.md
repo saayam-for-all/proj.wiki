@@ -87,7 +87,7 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 
 ---
 <details>
-<summary><b>Meeting – 10/13/2025</b></summary>
+<summary>Meeting – 10/13/2025</summary>
 
 ### **Type:** Weekly PM & Team Sync Meeting  
 ### **Purpose:** Discussion led by Rao (on behalf of Manoj) to review PM roles, project structures, and MVP 1.0 priorities.
