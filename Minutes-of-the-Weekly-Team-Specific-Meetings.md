@@ -3,6 +3,7 @@
 **Purpose:**  
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
+---
 <details>
 <summary>Meeting – 11/24/2025</summary>
 
@@ -65,7 +66,6 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 - Status: End of the week API interface will be done.
 - Working on MVP 1.0 release tasks.
 - Developers had develop all code to API and AWS.
-
 
 ## Business Analysis (BA)
 - No PMs joined.
