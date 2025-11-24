@@ -3,10 +3,8 @@
 **Purpose:**  
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
----
 <details>
 <summary>Meeting – 11/24/2025</summary>
-
 
 # Date: 11/24/2025
 # Meeting Lead: Ankita Pimple
@@ -83,8 +81,8 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 ## 3. Resource Allocation / Pending Assignments
 - Krithhika waiting for project to be assigned.
 
-
 </details>
+
 ---
 <details>
 <summary>Meeting – 10/27/2025</summary>
