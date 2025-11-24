@@ -30,7 +30,7 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 - Action: Please track all the issues and cross validate the time sheets on Wednesday
 
 ## DevSecOps
-- PMs: Anisha
+- PM: Anisha
 - Working on last week allocated pipelines.
 - New people assigned and updated on repo.
 - Assist new PM for this team
