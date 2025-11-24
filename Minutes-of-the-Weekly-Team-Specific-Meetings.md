@@ -3,6 +3,88 @@
 **Purpose:**  
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
+<details>
+<summary>Meeting – 11/24/2025</summary>
+
+
+# Date: 11/24/2025
+# Meeting Lead: Ankita Pimple
+# Meeting Type: Weekly PM Sync
+# Attendees: Project Managers
+
+## 1. Meeting Overview
+
+The weekly Project Management meeting was conducted to review project updates, track ongoing work across domains, and identify areas requiring attention.
+Most PMs joined and shared their updates; a few teams are still awaiting PM assignments.
+
+## 2. Team-Wise Updates
+
+## Web Application
+- PM: Preyanshi 
+- Worked on UI dashboard and API as per Rao changes.
+- Working on request details.
+- Bhargav working on Help request(Translation).
+- Shivani working on new project issues given by Rashmi.
+
+## Predictive ML
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## DevSecOps
+- PMs: Anisha
+- Working on last week allocated pipelines.
+- New people assigned and updated on repo.
+- Assist new PM for this team
+
+## Product Management
+- No PMs joined.
+- Action item 1: Please work with Nikhil in BA team on Music help category 
+- Action item 2: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Gen AI
+- PM : Prasanna 
+- Observed 5 issues without status in GitHub tracker.
+- Deployed Lambda function.
+- Working with frontend team on buttons when API is available.
+
+## Mobile Application
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Quality Assurance (QA)
+- PM : Sharanya
+- Status: On track and progressing well. 
+- Updated 1.0 pages and working on it. 
+
+## Backend
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Spatial
+- PM: Dhruv
+- Status: End of the week API interface will be done.
+- Working on MVP 1.0 release tasks.
+- Developers had develop all code to API and AWS.
+
+
+## Business Analysis (BA)
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+ 
+## UX/UI
+- No PMs joined.
+- Action: Please track all the issues and cross validate the time sheets on Wednesday
+
+## Request
+- PM: Ushashree
+- Action 2: Required new volunteer who has experience in JAVA to work on project.
+- Action 1: Rishabh need access to AWS 
+
+## 3. Resource Allocation / Pending Assignments
+- Krithhika waiting for project to be assigned.
+
+
+</details>
 ---
 <details>
 <summary>Meeting – 10/27/2025</summary>
