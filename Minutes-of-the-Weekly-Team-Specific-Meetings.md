@@ -33,7 +33,7 @@ Most PMs joined and shared their updates; a few teams are still awaiting PM assi
 - PM: Anisha
 - Working on last week allocated pipelines.
 - New people assigned and updated on repo.
-- Assist new PM for this team
+- Action item 1: Assist new PM for this team
 
 ## Product Management
 - No PMs joined.
