@@ -19,7 +19,7 @@ This page is designed to document the minutes of our weekly Project Management t
 - Issue #67 document completed and under review (Akash, Sugandha). Issue #30 (volunteer matching algorithm) training model in progress with expected code push next week. Issues #75 (emergency contacts – 192 countries) and #76 are in progress.
 
 # Mobile App Team
-Not part of MVP 1.0 but continuing feature parity with web app. Defect #218 (language change) is closed; QA resource left and replacement is needed. 
+- Not part of MVP 1.0 but continuing feature parity with web app. Defect #218 (language change) is closed; QA resource left and replacement is needed. 
 
 # Business Analyst (BA) Team
 - Group cleaned with ~50 active members. All assigned issues are in progress and ETAs will be finalized by end of Tuesday.
