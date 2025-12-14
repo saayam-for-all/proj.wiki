@@ -54,8 +54,8 @@ No updates
 All PMs must pick at least one MVP 1.0 feature, coordinate with stakeholders, and provide a clear ETA. Team lead tables and timesheets must be reviewed weekly to keep records accurate.
 
 </details>
---
 
+---
 <details>
 <summary>Meeting – 11/24/2025</summary>
 
