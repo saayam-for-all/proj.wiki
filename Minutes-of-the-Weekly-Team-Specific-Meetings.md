@@ -4,6 +4,57 @@
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 <details>
+<summary>Meeting – 12/08/2025</summary>
+
+# Date: 12/08/2025
+# Meeting Lead: Sharanya Gowda
+
+# Backend / Request Team
+
+- Working on Issue #10 (async requests) and Issue #41 with dependency on the Volunteer microservice. Team is short on Java developers (5–6 active). PM to ping Volunteer group and post request for Java devs in Org/Org1.
+
+# Volunteer Microservice
+
+- Backend teams are facing dependencies with Volunteer services, especially for Issue #10. Team leads are unclear. 
+
+# GenAI Team
+
+- Issue #67 document completed and under review (Akash, Sugandha). Issue #30 (volunteer matching algorithm) training model in progress with expected code push next week. Issues #75 (emergency contacts – 192 countries) and #76 are in progress.
+
+# Mobile App Team
+
+Not part of MVP 1.0 but continuing feature parity with web app. Defect #218 (language change) is closed; QA resource left and replacement is needed. 
+
+# Business Analyst (BA) Team
+
+- Group cleaned with ~50 active members. All assigned issues are in progress and ETAs will be finalized by end of Tuesday.
+
+# Security Team
+
+- Completed web app testing and now working on web metrics homepage and end-user login security view. Cleanup and timesheet enforcement ongoing, with Dec 14 as the inactivity cutoff. 
+
+# Database (DB) Team
+
+- Team cleanup complete.  Siddharth and Ashutosh to take more PM responsibility including MOMs and activity tracking. Team to assess need for additional PM support.
+
+# DevSecOps Team
+
+New PMs onboarded. Many new volunteers require beginner-level tasks and clearer direction. PMs must ensure Thursday meetings are covered and work is distributed.
+
+# Web App / Frontend Team
+
+Issue #24 (emergency contacts) frontend completed but blocked by backend dependency. Issue #1104 (US-only country dropdown) is closed. Progress delayed due to backend resource shortage and IP integration issues.
+
+# UX team
+
+No updates
+
+# Cross-Team / MVP 1.0
+
+All PMs must pick at least one MVP 1.0 feature, coordinate with stakeholders, and provide a clear ETA. Team lead tables and timesheets must be reviewed weekly to keep records accurate.
+
+
+<details>
 <summary>Meeting – 11/24/2025</summary>
 
 # Date: 11/24/2025
