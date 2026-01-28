@@ -7,7 +7,7 @@ This page is designed to document the minutes of our weekly Project Management t
 <summary>Meeting – 01/22/2026</summary>
 
 # Date: 01/22/2026  
----
+
 
 # Meeting Lead: Sharanya Gowda  
 # Meeting Type: Weekly PM Sync  
@@ -51,7 +51,7 @@ The meeting focused on team participation, onboarding of new members, CI/CD prog
 - Finalize onboarding documentation and tasks.
 
 </details>
----
+
 
 <details>
 <summary>Meeting – 12/08/2025</summary>
