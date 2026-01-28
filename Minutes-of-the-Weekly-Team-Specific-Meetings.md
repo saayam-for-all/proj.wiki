@@ -4,6 +4,56 @@
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 <details>
+<summary>Meeting – 01/22/2026</summary>
+
+# Date: 01/22/2026  
+---
+
+# Meeting Lead: Sharanya Gowda  
+# Meeting Type: Weekly PM Sync  
+
+## Attendees
+- Sharanya Gowda  
+- Piyush Dongre  
+- Akshata Botre  
+- Lief Gaebler  
+- Revanth Karanth  
+- Parth Deshmukh  
+- L Anu  
+
+## Meeting Overview
+The meeting focused on team participation, onboarding of new members, CI/CD progress, backend development updates, and cleanup of inactive contributors.
+
+## Individual Updates & Action Items
+
+- **Akshata Botre**
+  - Action: Create and circulate a poll to identify non-active team members for cleanup.
+
+- **Parth Deshmukh**
+  - Update: Actively working on the CI/CD pipeline setup and improvements.
+
+- **Piyush Dongre**
+  - Update:  
+    - Working on backend services.  
+    - Testing functionality using Python.  
+    - Working with local databases for development and testing.
+
+- **Lief Gaebler**
+  - Action: Create onboarding tasks to support new team members.
+
+- **Revanth Karanth**
+  - Update: Newly joined the group; onboarding in progress.
+
+## Next Steps
+- Share and review results of the inactivity poll.
+- Continue CI/CD pipeline implementation.
+- Track backend progress and testing outcomes.
+- Finalize onboarding documentation and tasks.
+
+</details>
+
+
+<details>
 <summary>Meeting – 12/08/2025</summary>
 
 # Date: 12/08/2025
