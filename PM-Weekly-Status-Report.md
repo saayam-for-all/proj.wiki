@@ -64,4 +64,4 @@ Full field descriptions are available in the **READ ME** tab of the report templ
 
 ## Questions
 
-Post in the **#pm** Slack channel. Do not DM the PM lead directly for report-related questions — keeping it in the channel means everyone benefits from the answer.
+Post in the **#proj-managers** Slack channel. Do not DM the PM lead directly for report-related questions — keeping it in the channel means everyone benefits from the answer.
