@@ -49,8 +49,8 @@ WhatsApp Pulse <br/> Engineers update
 team tracker]
     C --> D{Blocker Identified?}
     
-    D -->|Yes| E[Resolve in Group Chat or 
-Exec Channel]
+    D -->|Yes| E[Resolve in Group Chat or Exec 
+Channel]
     E --> F{Still Unresolved?}
     F -->|Yes| G[Log in PM Escalation Tracker]
     
