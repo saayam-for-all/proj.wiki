@@ -49,8 +49,8 @@ graph TD
     A[Monitor 'To-Do' Backlog] --> B[Engineers Pull Tasks <br/> Subject to strict WIP limit. 
 Mostly 1 ongoing issue 
 per engineer]
-    B --> C[Mon/Wed Async - 
-WhatsApp Pulse <br/> Engineers update 
+    B --> C[Mon/Wed Async 
+WhatsApp Pulse - <br/> Engineers update 
 team tracker]
     C --> D{Blocker Identified?}
     
