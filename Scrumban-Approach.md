@@ -65,3 +65,16 @@ Your role shifts from simply asking for status updates to actively managing the 
     *   **Manage the Backlog:** Review any unassigned tasks that nobody has addressed. Understand why they were skipped, ensure engineers are not stuck on aging issues, are equipped to tackle the tasks, and keep the pipeline ready for the next cycle.
     *   **Onboard Newcomers:** Use this time to explain our Scrumban approach and guide new volunteers on how to pull their first immediate task assignments.
 *   **Bi-Weekly Sprints:** Every once in two weeks, conduct a Sprint Review meeting utilizing the team's Scrum tracker updates to evaluate what was accomplished.
+
+
+graph TD
+    A[Product Roadmap Defined] -->|PdMs & BAs| B(Identify MVP Requirements)
+    B --> C{Technical Scoping}
+    C -->|Tech Leads| D[Deconstruct into Micro-Tasks]
+    D --> E[Size Tasks & Set Target ETAs]
+    E --> F[Draft GitHub Issues]
+    F --> G{QC Check: Ready?}
+    G -->|No: Missing Info| C
+    G -->|Yes: Fully Scoped| H[Prioritize in Backlog / 'To-Do']
+    style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#fff
+    style H fill:#047857,stroke:#10b981,stroke-width:2px,color:#fff
