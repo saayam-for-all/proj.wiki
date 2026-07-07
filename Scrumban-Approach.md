@@ -29,8 +29,9 @@ Deconstruction <br/> (Tech Leads & PMs)"]
     C --> D["Size Tasks & Set Target ETAs <br/> (PdMs & Tech Leads)"]
     D --> E["Draft GitHub Issues"]
     E --> F{"QC Check: Ready? <br/> (Project Manager)"}
-    F -->|"No: Missing Info"| G["Apply 'Needs-Sizing' 
-Label & Re-evaluate"]
+    F -->|"No: Missing Info"| G["Apply 'Help wanted' 
+Label & Re-evaluate with
+Tech Lead & PdM"]
     F -->|"Yes: Fully Scoped"| H["Prioritize in 'To-Do' Backlog"]
     
     style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#fff
