@@ -110,3 +110,5 @@ Your role shifts from simply asking for status updates to actively managing the 
     *   **Manage the Backlog:** Review any unassigned tasks that nobody has addressed. Understand why they were skipped, ensure engineers are not stuck on aging issues, are equipped to tackle the tasks, and keep the pipeline ready for the next cycle.
     *   **Onboard Newcomers:** Use this time to explain our Scrumban approach and guide new volunteers on how to pull their first immediate task assignments.
 *   **Bi-Weekly Sprints:** Every once in two weeks, conduct a Sprint Review meeting utilizing the team's Scrum tracker updates to evaluate what was accomplished.
+
+Keep the weekly meetings short and MOM very minimal. Focus your energy and time managing tasks.
