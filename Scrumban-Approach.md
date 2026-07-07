@@ -2,7 +2,7 @@
 
 Welcome to the official PM Runbook for Saayam's workflow transition. To best accommodate our volunteer workforce, we are moving from traditional Kanban project management to a **Scrumban** methodology (Scrum + Kanban). 
 
-This approach minimizes administrative overhead, protects engineer focus, and ensures our MVP moves forward through small, visible increments. Please review this guide to understand your responsibilities in this new workflow.
+This approach minimizes administrative overhead, protects engineer focus, and ensures our MVP moves forward through small, consistent and visible increments. Please review this guide to understand your responsibilities in this new workflow.
 
 ---
 
@@ -10,7 +10,7 @@ This approach minimizes administrative overhead, protects engineer focus, and en
 
 To keep our delivery pipeline moving efficiently, responsibilities are strictly divided. PMs do not define the product; they protect the timeline and the team.
 
-*   **The "What & Why" (Product Managers, BAs & Tech Leads):** Responsible for the product roadmap, defining requirements, task sizing, prioritization, and setting target ETAs on all GitHub issues.
+*   **The "What & Why" (Product Managers, BAs & Tech Leads):** Responsible for the product roadmap, defining requirements, task sizing, prioritization, and setting target ETAs on ALL GitHub issues.
 *   **The "How & When" (Project Managers):** Responsible for monitoring execution, enforcing Work-In-Progress (WIP) limits, tracking aging tasks, and removing workflow blockers. 
 *   **The "Execution" (Engineers):** Responsible for pulling tasks from the backlog, executing the work, and providing async updates.
 
@@ -20,11 +20,11 @@ To keep our delivery pipeline moving efficiently, responsibilities are strictly 
 
 Here is the logical map of how a task moves through our system:
 
-1.  **Ideation & Setup (PdM/BA/Tech Lead):** A requirement is identified. The PdM/BA and Tech Lead create the ticket, define the scope, assign an ETA, set the size, and prioritize it in the backlog.
+1.  **Ideation & Setup (PdM/BA/Tech Lead):** A requirement is identified. The PdM/BA and Tech Lead create the ticket, define the scope, assign an ETA, set the size, and prioritize it in the backlog as per the defined product roadmap.
 2.  **Quality Control (Project Manager):** The PM reviews the "To Do" column. *Rule:* If a task is missing an ETA, size, or clear requirements, the PM immediately kicks it back to the PdM/BA. It does not go to the engineers.
 3.  **Task Pulling (Engineer):** Based on capacity, an engineer pulls the highest-priority ready task into "In Progress." (PMs do not actively push or assign tasks).
 4.  **Execution & Tracking (Engineer & PM):** The engineer works on the task and logs async updates on Mondays and Wednesdays. The PM monitors the board to ensure the task is progressing according to its sized ETA.
-5.  **Completion & Review (Team):** The task is moved to "Done." Every two weeks, the completed work is assessed during the Sprint Review.
+5.  **Completion & Review (Team):** The task is moved to "Done." Every two weeks, the completed work is assessed during the Sprint Review to analyze if the tasks were deconstructed correctly and if there were any repetitive blockers during the sprint.
 
 ---
 
