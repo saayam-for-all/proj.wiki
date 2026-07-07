@@ -24,7 +24,7 @@ To keep our delivery pipeline moving efficiently, responsibilities are strictly 
 ```mermaid
 graph TD
     A[Product Roadmap Defined <br/> (PdMs & BAs)] --> B(Identify MVP Requirements <br/> (PdMs & BAs))
-    B --> C{Technical Scoping & Deconstruction <br/> (Tech Leads)}
+    B --> C[Technical Scoping & Deconstruction <br/> (Tech Leads)]
     C --> D[Size Tasks & Set Target ETAs <br/> (PdMs & Tech Leads)]
     D --> E[Draft GitHub Issues]
     E --> F{QC Check: Ready? <br/> (Project Manager)}
