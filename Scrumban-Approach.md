@@ -61,7 +61,7 @@ Your role shifts from simply asking for status updates to actively managing the 
 *   **Kanban Maintenance:** You are responsible for managing the GitHub Kanban board, ensuring it accurately reflects the team's Scrum tracker updates.
 *   **The Aging Task Protocol:** Monitor execution times against the established ETAs. If an engineer is working on a 1-day task for an entire week, the PM must flag it and address it with the engineer on the weekly call to protect the delivery timeline.
 *   **Weekly Team Meeting Focus:** 
-    *   **Clear Blockers:** Review and resolve all blockers that you are able to in the WhatsApp chat. Post resolutions in the Group Chats (not individual DMs) for visibility. If you cannot fix a blocker, add it to your Weekly PM Report for the Lead PM.
-    *   **Manage the Backlog:** Review any unassigned tasks that nobody has addressed. Understand why they were skipped, ensure engineers are not stuck on aging tasks, and keep the pipeline ready for the next cycle.
+    *   **Clear Blockers:** Review and resolve all blockers that you are able to in the WhatsApp chat. Post messages in the Group Chats (not individual DMs) for visibility and quicker responses. If doing cross team collaboration use exec channel or the general org channel for communication. If you cannot fix a blocker, add it to your Weekly PM Report for the Lead PM.
+    *   **Manage the Backlog:** Review any unassigned tasks that nobody has addressed. Understand why they were skipped, ensure engineers are not stuck on aging issues, are equipped to tackle the tasks, and keep the pipeline ready for the next cycle.
     *   **Onboard Newcomers:** Use this time to explain our Scrumban approach and guide new volunteers on how to pull their first immediate task assignments.
 *   **Bi-Weekly Sprints:** Every once in two weeks, conduct a Sprint Review meeting utilizing the team's Scrum tracker updates to evaluate what was accomplished.
