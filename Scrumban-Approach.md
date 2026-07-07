@@ -52,7 +52,7 @@ To maintain momentum without burning out the team on daily calls, we utilize lig
 *   **The Goal:** Remind engineers to update their progress in the team-specific tracker (template shared in the WhatsApp PM group).
 *   **The Two-Tier Tracking System:** 
     *   **[1st Report - Team Level]:** Volunteers log their updates in the team-specific **Saayam Scrumban Tracker**. Keep data entry minimal: *Engineer Name, Finished Task #, Task # Working On, and Blockers.*
-    *   **[2nd Report - Escalation Level]:** PMs log updates in the **Saayam PM Weekly Tracker** (link in WhatsApp PM group). This is *only* for issues requiring escalation or assistance from the Lead PM.
+    *   **[2nd Report - Escalation Level]:** PMs log updates in the **Saayam PM Weekly Tracker** (link in WhatsApp PM group). This is *only* for issues requiring escalation or assistance from the current Lead PM.
 
 ## 4. The Anchor: Weekly Sync & Kanban Management
 
