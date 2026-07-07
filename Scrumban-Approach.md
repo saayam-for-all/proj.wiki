@@ -32,7 +32,8 @@ Deconstruction <br/> (Tech Leads & PMs)"]
     F -->|"No: Missing Info"| G["Apply 'Help wanted' 
 Label & Re-evaluate with
 Tech Lead & PdM"]
-    F -->|"Yes: Fully Scoped"| H["Available for engineers 
+    F -->|"Yes: Fully Scoped"| H["Ready for engineers 
+to work 
 in 'To-Do' list"]
     
     style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#fff
