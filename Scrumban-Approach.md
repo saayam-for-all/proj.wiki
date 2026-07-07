@@ -43,7 +43,8 @@ Deconstruction <br/> (Tech Leads & PMs)"]
 ```mermaid
 graph TD
     A[Monitor 'To-Do' Backlog] --> B[Engineers Pull Tasks <br/> Subject to strict WIP limit]
-    B --> C[Mon/Wed Async WhatsApp Pulse <br/> Engineers update team tracker]
+    B --> C[Mon/Wed Async 
+WhatsApp Pulse <br/> Engineers update team tracker]
     C --> D{Blocker Identified?}
     
     D -->|Yes| E[Resolve in Group Chat or Exec Channel]
@@ -52,7 +53,8 @@ graph TD
     
     D -->|No| H[Monitor Task Aging vs. ETA]
     H --> I{Is Task Aging or Volunteer Ghosted?}
-    I -->|Yes| J[Apply Release Protocol or Flag for Weekly Sync]
+    I -->|Yes| J[Apply Release Protocol 
+or Flag for Weekly Sync]
     I -->|No| K[Task Moves to Done]
     
     style J fill:#ca8a04,stroke:#eab308,stroke-width:2px,color:#fff
