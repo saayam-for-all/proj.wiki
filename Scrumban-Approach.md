@@ -23,13 +23,13 @@ To keep our delivery pipeline moving efficiently, responsibilities are strictly 
 
 ```mermaid
 graph TD
-    A[Product Roadmap Defined <br/> (PdMs & BAs)] --> B(Identify MVP Requirements <br/> (PdMs & BAs))
-    B --> C[Technical Scoping & Deconstruction <br/> (Tech Leads)]
-    C --> D[Size Tasks & Set Target ETAs <br/> (PdMs & Tech Leads)]
-    D --> E[Draft GitHub Issues]
-    E --> F{QC Check: Ready? <br/> (Project Manager)}
-    F -->|No: Missing Info| G[Apply 'Needs-Sizing' Label & Re-evaluate]
-    F -->|Yes: Fully Scoped| H[Prioritize in 'To-Do' Backlog]
+    A["Product Roadmap Defined <br/> (PdMs & BAs)"] --> B("Identify MVP Requirements <br/> (PdMs & BAs)")
+    B --> C["Technical Scoping & Deconstruction <br/> (Tech Leads)"]
+    C --> D["Size Tasks & Set Target ETAs <br/> (PdMs & Tech Leads)"]
+    D --> E["Draft GitHub Issues"]
+    E --> F{"QC Check: Ready? <br/> (Project Manager)"}
+    F -->|"No: Missing Info"| G["Apply 'Needs-Sizing' Label & Re-evaluate"]
+    F -->|"Yes: Fully Scoped"| H["Prioritize in 'To-Do' Backlog"]
     
     style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#fff
     style H fill:#047857,stroke:#10b981,stroke-width:2px,color:#fff
