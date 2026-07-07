@@ -29,7 +29,8 @@ Deconstruction <br/> (Tech Leads & PMs)"]
     C --> D["Size Tasks & Set Target ETAs <br/> (PdMs & Tech Leads)"]
     D --> E["Draft GitHub Issues"]
     E --> F{"QC Check: Ready? <br/> (Project Manager)"}
-    F -->|"No: Missing Info"| G["Apply 'Needs-Sizing' Label & Re-evaluate"]
+    F -->|"No: Missing Info"| G["Apply 'Needs-Sizing' 
+Label & Re-evaluate"]
     F -->|"Yes: Fully Scoped"| H["Prioritize in 'To-Do' Backlog"]
     
     style A fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#fff
@@ -44,7 +45,8 @@ Deconstruction <br/> (Tech Leads & PMs)"]
 graph TD
     A[Monitor 'To-Do' Backlog] --> B[Engineers Pull Tasks <br/> Subject to strict WIP limit]
     B --> C[Mon/Wed Async 
-WhatsApp Pulse <br/> Engineers update team tracker]
+WhatsApp Pulse <br/> Engineers update 
+team tracker]
     C --> D{Blocker Identified?}
     
     D -->|Yes| E[Resolve in Group Chat or Exec Channel]
