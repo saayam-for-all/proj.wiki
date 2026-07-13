@@ -3,6 +3,77 @@
 **Purpose:**  
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
+# Meeting Sync – 07/13/2026
+
+## Meeting Details
+* **Meeting Lead:** Jeevan Deep
+* **Meeting Type:** Weekly PM Sync
+* **Attendees:** Project Managers
+
+---
+
+## 1. Executive Summary & Key Decisions
+* **Inactivity Cleanup:** 2 consecutive weeks of inactivity results in removal.
+* **Cleanup Process:** PMs must post polls, compare timesheets, and send inactive lists (with phone numbers) to Jeevan.
+* **GitHub Access:** Jeevan will directly provision all access going forward.
+* **Scrumban Transition:** Moving to a unified MVP 1.0 Scrumban board to align differing issue IDs between BA, Dev, and QA teams.
+
+## 2. Action Items
+
+| Assignee | Task | Deadline | Status |
+| :--- | :--- | :--- | :--- |
+| All PMs | Post poll regarding inactivity timesheet review | 07/15/2026 | Pending |
+| All PMs | Submit inactive volunteer list to Jeevan | 07/15/2026 | Pending |
+| Janhavi | Send new GitHub IDs and revoke Rishabh Samval's access | ASAP | Pending |
+| Ashmitha | Send GitHub IDs to Jeevan for write access | ASAP | Pending |
+| Nirupama | Send MVP task IDs to Jeevan for unified board mapping | ASAP | Pending |
+| Boomi | Connect with new joiner Kumar (Java/Python dev) | ASAP | Pending |
+| Rahul | Text Jeevan for GitHub access and WhatsApp group addition | ASAP | Pending |
+
+## 3. Critical Blockers & Risks
+* **DevSecOps:** AWS access pending (South Virginia working on resolution).
+* **DevSecOps:** Lack of GitHub write access prevents updating task statuses and MOMs.
+* **Security:** No tech lead has reached out since last week; pending Krishna Mahavishi's replacement.
+* **Data Team:** Severe task shortage with only 3 open tasks for ~60 active volunteers.
+* **Data Team:** Tracking assignments via Excel due to GitHub's 10-person assignment limit.
+
+## 4. Team-Wise Updates
+
+### Data Team
+* **PM / Lead:** Janhavi
+* **Status:** ~60 active volunteers and 59 inactive (removal list incoming). 2 data engineering tasks in testing, 1 analytics task open. 
+
+### Mobile Application
+* **PM / Lead:** Drashti
+* **Status:** 2 active engineers. New joiners are completing onboarding and will attend Thursday's meeting.
+
+### Quality Assurance (QA)
+* **PM / Lead:** Nirupama / Pallavi
+* **Status:** 7 active members with 7–8 open MVP tasks. New joiner Sriharsha assigned to donate page functionality testing.
+
+### DevSecOps
+* **PM / Lead:** Ashmitha
+* **Status:** CI pipeline changes completed with validation planned for this week. 2 new volunteers onboarded for initial tasks.
+
+### Database
+* **PM / Lead:** Srishti / Priya
+* **Status:** ~10 active members. Priya is managing MOMs and activity tracking.
+
+### Volunteer / Geospatial
+* **PM / Lead:** Boomi
+* **Status:** 1 active engineer. Joining Kaushika's Wednesday call. 
+
+### Creative / Finance
+* **PM / Lead:** Nyasha
+* **Status:** Finalizing the YouTube video. Will be reassigned back to Finance or the general PM pool once the creative assignment wraps.
+
+### Web Application
+* **PM / Lead:** Rahul
+* **Status:** Rahul newly assigned to replace Udwav. Coordinating with Amal.
+
+### Business Analysis (BA)
+* **PM / Lead:** Onam / Renuka
+* **Status:** Coordinating with Vishwanath and Tanmay to clean up the MVP 1.0 page and update active PM assignments.
 
 <details>
 <summary>Meeting – 12/08/2025</summary>
