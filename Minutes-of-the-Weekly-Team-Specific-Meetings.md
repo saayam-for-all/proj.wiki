@@ -3,6 +3,8 @@
 **Purpose:**  
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
+---
+
 <details>
 <summary>Meeting – 07/13/2026</summary>
 
@@ -99,6 +101,7 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Status:** Coordinating with Vishwanath and Tanmay to clean up the MVP 1.0 page and update active PM assignments.
 </details>
 
+---
 <details>
 <summary>Meeting – 12/08/2025</summary>
 
