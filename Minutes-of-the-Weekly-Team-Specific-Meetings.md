@@ -11,6 +11,28 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Meeting Type:** Weekly PM Sync
 * **Attendees:** Project Managers
 
+### Meeting Attendees
+
+* **Jeevan Deep** (Meeting Lead)
+* **Ashmitha Pandeti** (DevSecOps)
+* **Bhumi Kakade** (Volunteer / Geospatial)
+* **Drashti Chikhalia** (Mobile Application)
+* **Janhavi Chavan** (Data Team)
+* **Kumar Hasti** (New Joiner / Java Dev)
+* **Nirupama Vadapalli** (Quality Assurance)
+* **Nyasha Nyamowa** (Creative / Finance)
+* **Onam Priya** (Business Analysis)
+* **Pallavi Sonawane** (Quality Assurance)
+* **Priya Shah** (Database)
+* **Rahul Kumar Rao Kaitha** (Web Application)
+* **Renuka Challa** (Business Analysis)
+* **Sriharsha Kotamarthi** (Quality Assurance)
+* **Srishti Shetty** (Database)
+* **Yuvraj Bhagat** (Security)
+* **Vishwanath Patil* (Prod)
+
+*(Note: Abria, Kwan, and Saujaniya were also acknowledged on the call).*
+
 ---
 
 ## 1. Executive Summary & Key Decisions
