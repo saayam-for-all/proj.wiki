@@ -6,6 +6,40 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
+<summary>Meeting – 07/20/2026</summary>
+
+## 1. Meeting Attendees
+
+* **Jeevan Deep** (Meeting Lead)
+* **Bhumi Kakade** (Volunteer / Geospatial)
+* **Janhavi Chavan** (Data Team)
+* **Nirupama Vadapalli** (Quality Assurance)
+* **Nyasha Nyamowa** (Creative / Finance)
+* **Pallavi Sonawane** (Quality Assurance)
+* **Priya Shah** (Database)
+* **Rahul Kumar Rao Kaitha** (Web Application)
+* **Vishwanath Patil* (Prod)
+* **Siddardth Pathipaka* (Request)
+* ** Ruthwik Dhaipulle* (Data)
+* ** Shreya Mishra* (BA)
+
+
+## 2. Topics Discussed
+
+* **Inactivity Cleanup:** 3 consecutive weeks of inactivity results in removal.
+* **Weekly report** Walked through PMs blockers and bottlenecks
+* **MOM** Reiterated usage of MOM on Github wiki
+* **Scrumban Transition:** Moving to a unified MVP 1.0 Scrumban board. Understood how every team is currently progressing in the transition.
+
+## 3. To Do
+
+* **Cleanup Process:** PMs must post polls, compare timesheets, and send inactive lists (with phone numbers) to PM lead.
+* **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
+* **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
+
+---
+
+<details>
 <summary>Meeting – 07/13/2026</summary>
 
 ## Meeting Details
