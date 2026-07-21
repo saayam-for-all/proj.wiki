@@ -36,7 +36,7 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Cleanup Process:** PMs must post polls, compare timesheets, and send inactive lists (with phone numbers) to PM lead.
 * **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
 * **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
-
+</details>
 ---
 
 <details>
@@ -135,6 +135,9 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Status:** Coordinating with Vishwanath and Tanmay to clean up the MVP 1.0 page and update active PM assignments.
 </details>
 
+
+<details>
+<summary>2025</summary>
 ---
 <details>
 <summary>Meeting – 12/08/2025</summary>
