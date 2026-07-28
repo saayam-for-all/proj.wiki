@@ -41,7 +41,6 @@ This page is designed to document the minutes of our weekly Project Management t
 </details>
 
 ---
----
 
 <details>
 <summary>Meeting – 07/20/2026</summary>
