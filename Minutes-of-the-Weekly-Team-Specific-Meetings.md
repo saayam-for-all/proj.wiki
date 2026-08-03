@@ -6,6 +6,38 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
+<summary>Meeting – 08/03/2026</summary>
+
+## 1. Meeting Attendees
+
+* **Jeevan Deep** (Meeting Lead)
+* **Bhumi Kakade** (Volunteer / Geospatial)
+* **Janhavi Chavan** (Data Team)
+* **Nyasha Nyamowa** (Creative / Finance)
+* **Pallavi Sonawane** (Quality Assurance)
+* **Priya Shah** (Database)
+* **Rahul Kumar Rao Kaitha** (Web Application)
+* **Ruthwik Dhaipulle* (Data)
+* **Shreya Mishra* (BA)
+* **Shreya Mishra* (BA)
+* **Shrishti
+* **Amal
+
+
+## 2. Topics Discussed
+
+* **Weekly report** Walked through PMs blockers and bottlenecks
+* **Scrumban Transition:** Moving to a unified MVP 1.0 Scrumban board. Understood how every team is currently progressing in the transition.
+
+## 3. To Do
+
+* **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
+* **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
+</details>
+
+---
+
+<details>
 <summary>Meeting – 07/28/2026</summary>
 
 ## 1. Meeting Attendees
@@ -38,6 +70,8 @@ This page is designed to document the minutes of our weekly Project Management t
 
 * **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
 * **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
+* **Amal to provide an update from Rashmi. Sid, to provide an update about the missing github link.
+* **Jeevan to clear the blocker regarding the ba #41, #26.
 </details>
 
 ---
