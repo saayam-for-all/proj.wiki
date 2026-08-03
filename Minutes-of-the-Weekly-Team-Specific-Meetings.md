@@ -19,7 +19,6 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Rahul Kumar Rao Kaitha** (Web Application)
 * **Ruthwik Dhaipulle* (Data)
 * **Shreya Mishra* (BA)
-* **Shreya Mishra* (BA)
 * **Shrishti
 * **Amal
 
@@ -33,6 +32,8 @@ This page is designed to document the minutes of our weekly Project Management t
 
 * **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
 * **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
+* **Amal to provide an update from Rashmi. Sid, to provide an update about the missing github link.
+* **Jeevan to clear the blocker regarding the ba #41, #26.
 </details>
 
 ---
@@ -70,8 +71,6 @@ This page is designed to document the minutes of our weekly Project Management t
 
 * **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
 * **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
-* **Amal to provide an update from Rashmi. Sid, to provide an update about the missing github link.
-* **Jeevan to clear the blocker regarding the ba #41, #26.
 </details>
 
 ---
