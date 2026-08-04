@@ -1,23 +1,47 @@
-To best accommodate our volunteer workforce, we are moving from traditional Kanban project management to a **Scrumban** methodology (Scrum + Kanban). 
-
-This approach minimizes administrative overhead, protects engineer focus, and ensures our MVP moves forward through small, consistent, and visible increments. Please review this guide to understand your responsibilities in this new workflow.
+Managing volunteers doesn't need to be overwhelming. As a Saayam PM, your primary job isn't defining technical tasks—it's **keeping the team connected, unblocking friction, and keeping the board honest.**
 
 ---
 
-## The Division of Responsibilities
+## The Weekly PM Flow at a Glance
 
-To keep our delivery pipeline moving efficiently, responsibilities are strictly divided. PMs do not define the product; they protect the timeline and the team.
+```mermaid
+flowchart LR
+    A["<b>1. Quick QC Check</b><br/>(As Needed)"] --> B["<b>2. Mon & Wed Async Pulse</b><br/>(WhatsApp + Tracker)"]
+    B --> C["<b>3. Weekly Live Sync</b><br/>(Meeting + MOM)"]
+    C --> D["<b>4. Weekly PM Report</b><br/>(Escalate Blockers)"]
 
-### Project Manager Responsibilities
+    style A fill:#1e293b,stroke:#3b82f6,color:#fff
+    style B fill:#1e293b,stroke:#3b82f6,color:#fff
+    style C fill:#047857,stroke:#10b981,color:#fff
+    style D fill:#ca8a04,stroke:#eab308,color:#fff
+```
 
-1. **Assist in Scoping:** Collaborate with Tech Leads during the technical scoping and deconstruction of MVP requirements.
-2. **Perform Issue QC:** Conduct Quality Control (QC) checks on all drafted GitHub issues before they reach the engineering team, under the field section.
-3. **Reject Incomplete Scope:** Apply the 'Help wanted' label to any poorly scoped tickets and kick them back to the Tech Lead and PdM for re-evaluation.
-4. **Approve for 'To-Do':** Verify that fully scoped and sized tickets are correctly staged in the 'To-Do' backlog for engineers to pull.
-5. **Manage GitHub Projects:** Act as the primary administrator for the GitHub Project boards, ensuring all fields (status, assignees, milestones, priority) are accurate and up to date.
-6. **Enforce WIP Limits:** Strictly monitor Work In Progress (WIP) limits, ensuring engineers are mostly pulling only 1-2 ongoing issue at a time to prevent overload and bottlenecks.
-7. **Monitor the Pulse:** Track the Monday and Wednesday asynchronous WhatsApp Pulse checks (Your personal team tracker), ensuring all engineers update the team tracker.
-8. **Track Task Aging:** Continuously monitor active tasks against their Target ETAs to identify stalled work early.
-9. **Resolve Blockers:** Act quickly to resolve reported blockers via the Group Chat.
-10. **Escalate Unresolved Issues:** Log any blockers that cannot be immediately resolved into the PM weekly Tracker.
-11. **Manage Ghosting/Stagnation:** Execute the Release Protocol or flag issues for the Weekly Sync if a task is aging past its ETA or if a volunteer engineer ghosts the project. Remind them that we will send their universities an email about their termination from Saayam, if inactive for about 2 weeks in a row.
+---
+
+## 1. Quick Task Check *(Before Work Starts)*
+
+*   **Review New Issues:** Briefly check the Product Managers(PdM) and the BAs' drafted GitHub issues before engineers pull them.
+*   **Flag Incomplete Scope:** If a ticket is vague or missing specs(BRDs, PRDs etc), tag it with `Help wanted`(under labels section on task) and pass it back to the Tech Lead/PdM.
+*   **Approve for 'To-Do':** Fully scoped tasks sit in 'To-Do' ready for engineers.
+
+---
+
+## 2. Mid-Week Async Pulse *(Mon & Wed)*
+
+*   **Send Reminder:** Drop a quick ping in the team WhatsApp chat on **Monday & Wednesday**.
+*   **Check Updates:** Ensure engineers log what they completed and what they're actively working on. With this you should have a list of active and inactive members. If any engineer is inactive for 2 weeks, verify the same in the HR attendance tracker and let the Lead PM know so they can trigger an email to the engineer's ISSS dept.
+*   **Enforce Focus:** Make sure volunteers stay focused (ideally **1-2 active task** per person).
+*   **Catch Stalled Work:** If someone goes quiet or a task isn't moving, check in to see if they're blocked.
+
+---
+
+## 3. Weekly Live Sync & Reporting *(1x per Week)*
+
+*   **Host the Call:** Lead the weekly meeting with your Tech Lead and engineers.
+    *   Review overall team progress.
+    *   Assign incoming tasks from 'To-Do'.
+    *   Tackle tech roadblocks as a group.
+*   **Wrap up the Call:** Log **MOM (Minutes of Meeting)** and take **Attendance** right before ending the call.
+*   **File the PM Report:** Complete your **PM Weekly Status Report**:
+    *   Summarize team progress.
+    *   Escalate any persistent blockers or technical issues you couldn't solve locally.
