@@ -36,7 +36,7 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Scrumban Transition:** To send a list of MVP tasks to connect with the already existing BA tasks.
 * **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
 * **Capacity concern at QA. Amal to check with his team and move some volunteers to QA
-* **Jeevan to assign new PMs to DevSecOps and MobileApp
+* **Jeevan to assign new PMs to DevSecOps and MobileApp and map QA, Volunteer team's MVP task.
 * **Yuvraj and Vishwanath to sync up with Praveen from Prod and take up responsibilities.
 </details>
 
