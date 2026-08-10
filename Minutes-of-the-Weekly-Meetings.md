@@ -22,6 +22,7 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Shine Menda
 * **Amal
 * **Veda Sahithi
+* **Veda Sahithi
 
 
 
