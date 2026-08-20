@@ -3,7 +3,7 @@ This page lists the confidants and the areas they are responsible for. They will
 ## Roster
 
 * Mon - DevSecOps, Security and QA teams: Rashmi Bilaskar, Nirupama Vadapalli
-* Tue - Non - Programming roles: Renuka Challa, Jeevan Deep Borugadda, Krishna Kishore Katta, Keerthi Maddhuri 
+* Tue - Non Programming roles: Renuka Challa, Jeevan Deep Borugadda, Krishna Kishore Katta, Keerthi Maddhuri 
 * Wed - End to End 1.0 MVP WebApp integration: Pallavi Chitrada, Rashmi Bilaskar, Sugandha Agrawal, Renuka Challa
 * Thu - All Python based projects: Sugandha Agrawal 
 * Fri - All Java based projects: Rashmi Bilaskar 
