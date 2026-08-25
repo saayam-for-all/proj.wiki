@@ -6,6 +6,47 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
+<summary>Meeting – 08/24/2026</summary>
+
+## 1. Meeting Attendees
+
+* **Jeevan Deep** (Meeting Lead)
+* **Bhumi Kakade** (Volunteer / Geospatial)
+* **Janhavi Chavan** (Data Team)
+* **Pallavi Sonawane** (Quality Assurance)
+* **Siddardth
+* **Durga Venkata Sai
+* **Shreya Mishra* (BA)
+* **Vishwanath Patil
+* **Yuvraj Bhagat
+* **Ashmitha Pandeti
+* **Natraj Nachiketa Rao
+* **Aarushi Gaikwad
+* **Shivani Chouksey
+* **Amaldev Kuttappan
+* **Srishti Shetty
+
+
+## 2. Topics Discussed
+
+* **Weekly report** Walked through PMs blockers and bottlenecks
+* **Scrumban Transition:** Moving to a unified MVP 1.0 Scrumban board. Waiting on MVP list from Security.
+* **Work overload** For teams like QA and Prod, work is more than the # of volunteers. 
+* **Access POC** POC identified by Ashmitha. Undergoing training currently.
+* **Step Function** Single POC Rishabh unavailable/ not reachable right now due to time zone differences.
+* **Data team GitHub access** Janhavi sent a list of newly joined volunteers that need GitHub access.  
+
+## 3. To Do
+
+* **Scrumban Transition:** To add the already sent list of MVP tasks to the new dashboard.
+* **Weekly Engg report** To implement a report for engineers teamwise, to track work and maintain updated list of volunteers
+* **Capacity concern at QA and Prod. Posted message already in org chats.
+* **Yuvraj and Shine to sync up with Vijay and come up with MVP tasks by Thursday EOD.
+</details>
+
+---
+
+<details>
 <summary>Meeting – 08/17/2026</summary>
 
 ## 1. Meeting Attendees
