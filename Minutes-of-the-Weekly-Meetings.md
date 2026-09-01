@@ -6,7 +6,7 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
-# Meeting – 08/31/2026
+<summary>Meeting – 08/31/2026</summary># 
 
 ## 1. Meeting Attendees
 
