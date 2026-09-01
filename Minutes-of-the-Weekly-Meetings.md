@@ -4,6 +4,47 @@
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 ---
+# Meeting – 08/31/2026
+
+## 1. Meeting Attendees
+
+* **Jeevan Deep** (Meeting Lead)
+* **Shine Menda**
+* **Yuvraj Bhagat**
+* **Aarushi Gaikwad** (DevSecOps)
+* **Ashmitha Pandeti** (DevSecOps)
+* **Bhumi Kakade** (Volunteer)
+* **Durga Venkata Sai Sri Kasagana** (Product Management)
+* **Janhavi Chavan** (Data)
+* **Pallavi Sonawane** (QA Team)
+* **Ruthwik Dhaipulle** (Data)
+* **Shivani Chouksey** (Volunteer)
+* **Shreya Mishra** (Business Analysts)
+* **Srishti Shetty** (Database)
+* **Veda / Veda's iPhone** (Gen AI)
+* **Vishwanath Patil** (Product Management)
+* **Amaldev Kuttappan (WebApp)
+* **Siddardth Pathipaka (Backend Request)
+
+## 2. Topics Discussed
+
+* **Infrastructure & Blockers:** GitHub Actions AWS keys are expired, actively blocking GenAI regression deployments and tasks (#80, #92). DevSecOps is involved, and an escalation meeting is needed. Additionally, Venkat (Backend) is still blocked pending GitHub/Org access.
+* **Product Restructuring:** Moving from issue-based to feature-based ownership. Two PMs will own each feature end-to-end. Strict attendance policies are now being enforced across the board; the BA team has already removed 7 inactive members.
+* **Architecture Alignment:** The BA team raised an issue (#22) regarding a mismatch with GenAI endpoints. Teams need to align on the BRD and technical architecture.
+* **Database Milestones:** Phase 1 (Sequence Generators) and Phase 2 (Microservices Normalization) are complete. Phase 3 (Ireland/Stockholm regional updates) is currently in progress, with CI/CD base setup underway for Phase 4.
+* **QA & BA Synchronization:** Multiple BA issues were successfully deployed (#34-38, 43, 50, 58-60). BA leads are now actively communicating with the QA Lead (Niru) to ensure QA engineers are assigned to the next batch of deliverables.
+* **WebApp & Data Progress:** Data completed their P0 tasks and are focusing on Lambda functions. WebApp merged multiple API integrations and bug fixes, but the Admin Dashboard remains pending Sana's mock approval. 
+
+## 3. To Do
+
+* **Sugandha / DevSecOps:** Convene an escalation meeting by Friday (with Mustakim, Sameer, Rashmi, and Dhara) to resolve the expired AWS keys. Add Vaibhav as a collaborator for Issue #149.
+* **DevSecOps:** Resolve Venkat's pending GitHub access blocker immediately.
+* **Sugandha / BA Team:** Facilitate an introduction between the GenAI and BA teams to align on the architecture and endpoint mismatch for Issue #22.
+* **Pallavi / Database Team:** Coordinate with the Microservices team today/tomorrow for the Ireland and Stockholm regional updates.
+* **PM Team:** Complete tech stack mapping for members and officially issue feature assignments based on backend dependency confirmations.
+* **Srinivas (Backend):** Sync with Kabir and assign step-functionality issues by tomorrow. 
+* **Niru (QA Lead):** Assign QA testers to pending BA issues (#29, 55, 56, 57, 69).
+---
 
 <details>
 <summary>Meeting – 08/24/2026</summary>
