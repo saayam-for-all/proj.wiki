@@ -4,6 +4,7 @@
 This page is designed to document the minutes of our weekly Project Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 ---
+
 <details>
 # Meeting – 08/31/2026
 
@@ -47,6 +48,7 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Niru (QA Lead):** Assign QA testers to pending BA issues (#29, 55, 56, 57, 69).
 
 </details>
+
 ---
 
 <details>
