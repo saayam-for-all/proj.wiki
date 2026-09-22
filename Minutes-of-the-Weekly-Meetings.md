@@ -5,6 +5,45 @@ This page is designed to document the minutes of our weekly Project Management t
 
 ---
 
+<details> 
+<summary>Meeting – 09/21/2026</summary>
+## 1. Meeting Attendees
+Siddardth (Meeting Lead - Backend Request PM)
+Alisha (QA)
+Pallavi (QA)
+Janvi (Data)
+Rutvik / Rithvik (Data)
+Arushi (DevSecOps)
+Durga (Product Management)
+Vishwanath Patil (Product Management)
+Bharathi (WebApp — new Lead)
+Pragna (WebApp — new PM)
+Shivani (Volunteer)
+Shishti (Database)
+Shreya (Business Analysts) — joined late
+Nataraj (Business Analysts)
+Yuvraj (Security)
+AI/ML Representative (Likita or Srinivas — exact name unclear in transcript)
+## 2. Topics Discussed
+QA: No blockers; sufficient volunteer coverage and timely responses from cross-functional teams.
+Data: Prior access issues resolved. Team is working the data pipeline and building out tasks for ~70 volunteers.
+Product Restructuring & Blockers: Feature ownership reshuffled so each feature has an experienced PM paired with newer members (ETA end of day Thursday). Two live blockers: BA54 (incomplete login page, blocking all authenticated pages) and BA67 (Google SSO — manual-testing errors, needs backend confirmation).
+WebApp Leadership Change: Bharathi has taken over as WebApp lead following Amal's departure from the organization; Pragna joined as the new product manager. Task 1456 remains pending QA feedback.
+Volunteer Engagement: Three new volunteers joined, but 10+ members are missing timesheets or meetings, with only two or three consistently completing both. An inactive-volunteer list is being compiled for removal.
+Database: Supporting the GenAI search MVP and re-verifying the Ireland, Virginia, and Stockholm database scripts/tables after the database lead's weekend changes. No blockers.
+DevSecOps: Working the CI/CD pipeline and streamlining the access-provisioning form. Previously flagged items (issue 90, issue 46, PR 154) are resolved or not currently blocking.
+BA Status: 8 issues have no developer assigned, 7 have an unresponsive/stalled developer, and 5 have no QA assigned. BA reporting was behind this week due to Shreya's absence at last Friday's meeting.
+Security / Access: Nilesh Patil's GitHub org access needs confirmation of correct repository scope. Inactive Security team members identified for removal from WhatsApp and the org.
+AI/ML Transition: Vedha left the organization after accepting a full-time role; the remaining representative will provide updates from the EST time zone going forward.
+## 3. To Do
+Arushi: Confirm Nilesh Patil's access-form details and provision any missing repository access; coordinate with Yuvraj on WhatsApp.
+Shivani: Add inactive Volunteer team members to the inactive volunteer sheet in the weekly report.
+Bharathi: Send Pallavi the details for WebApp task 1456 so QA can provide feedback.
+Nataraj: Collect the BA update from Shreya and ensure the BA section of the weekly report is completed. (Due: ASAP)
+Yuvraj: Remove inactive Security members from WhatsApp, then add their names to the inactive volunteer sheet for Jiven.
+Shreya: Add the BA blocker issue names to the weekly report and share the five QA-needed issues with Pallavi or Arushi.
+</details>
+---
 <details>
 <summary>Meeting – 08/31/2026</summary># 
 
