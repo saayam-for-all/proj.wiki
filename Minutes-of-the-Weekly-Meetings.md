@@ -8,6 +8,7 @@ This page is designed to document the minutes of our weekly Project Management t
 <details> 
 <summary>Meeting – 09/21/2026</summary>
 ## 1. Meeting Attendees
+
 * **Siddardth (Meeting Lead - Backend Request PM)
 * **Alisha (QA)
 * **Pallavi (QA)
@@ -24,7 +25,9 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Nataraj (Business Analysts)
 * **Yuvraj (Security)
 * **AI/ML Representative (Likita or Srinivas — exact name unclear in transcript)
+
 ## 2. Topics Discussed
+
 * **QA: No blockers; sufficient volunteer coverage and timely responses from cross-functional teams.
 * **Data: Prior access issues resolved. Team is working the data pipeline and building out tasks for ~70 volunteers.
 * **Product Restructuring & Blockers: Feature ownership reshuffled so each feature has an experienced PM paired with newer members (ETA end of day Thursday). Two live blockers: BA54 (incomplete login page, blocking all authenticated pages) and BA67 (Google SSO — manual-testing errors, needs backend confirmation).
@@ -35,7 +38,9 @@ This page is designed to document the minutes of our weekly Project Management t
 * **BA Status: 8 issues have no developer assigned, 7 have an unresponsive/stalled developer, and 5 have no QA assigned. BA reporting was behind this week due to Shreya's absence at last Friday's meeting.
 * **Security / Access: Nilesh Patil's GitHub org access needs confirmation of correct repository scope. Inactive Security team members identified for removal from WhatsApp and the org.
 * **AI/ML Transition: Vedha left the organization after accepting a full-time role; the remaining representative will provide updates from the EST time zone going forward.
+
 ## 3. To Do
+
 * **Arushi: Confirm Nilesh Patil's access-form details and provision any missing repository access; coordinate with Yuvraj on WhatsApp.
 * **Shivani: Add inactive Volunteer team members to the inactive volunteer sheet in the weekly report.
 * **Bharathi: Send Pallavi the details for WebApp task 1456 so QA can provide feedback.
