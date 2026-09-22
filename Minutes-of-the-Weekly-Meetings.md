@@ -42,8 +42,9 @@ Bharathi: Send Pallavi the details for WebApp task 1456 so QA can provide feedba
 Nataraj: Collect the BA update from Shreya and ensure the BA section of the weekly report is completed. (Due: ASAP)
 Yuvraj: Remove inactive Security members from WhatsApp, then add their names to the inactive volunteer sheet for Jiven.
 Shreya: Add the BA blocker issue names to the weekly report and share the five QA-needed issues with Pallavi or Arushi.
+
 </details>
----
+
 <details>
 <summary>Meeting – 08/31/2026</summary># 
 
