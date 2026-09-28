@@ -6,6 +6,54 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details> 
+<summary>Meeting – 09/28/2026</summary>
+## 1. Meeting Attendees
+
+* **Jeevan Deep (Meeting Lead)
+* **Alisha Rawat (QA)
+* **Pallavi Sonawane (QA)
+* **Ruthwik Dhaipulle (Data) — joined briefly / driving
+* **Aarushi Gaikwad (DevSecOps)
+* **Durga Venkata Sai Sri Kasagana (Product Management)
+* **Pragna (WebApp PM)
+* **Bhumi Kakade (Volunteer)
+* **Shivani Chouksey (Volunteer)
+* **Srishti Shetty (Database)
+* **Yuvraj Bhagat (Security)
+* **Shane / Shain (Security)
+* **Shreya Mishra (Business Analysts)
+* **Likhitha Srinivas (GenAI / AI/ML PM)
+* **Nachiketa (Product Management)
+
+## 2. Topics Discussed
+
+* **GitHub Visibility & Scrumban Task Grooming: Jeevan stressed that while teams maintain internal spreadsheets, task housekeeping (size, priority, ETA, and assigned engineer) must be actively reflected on GitHub. This ensures visibility for leadership (Jeevan, Ram, Rob) and continuity when volunteers depart. Teams agreed to batch-update their GitHub tasks over the weekend so dashboards are current by Monday morning. A unified cross-team tracker on GitHub is planned for next week.
+* **Access Provisioning & Form Scope: AWS access is typically provisioned within 1–2 days (1 day for GitHub). Issue 153 covers GenAI access, and issue 159 is internal. Aarushi noted that volunteers frequently request non-AWS/GitHub platforms (Slack, Netlify) on the form. Jeevan clarified that Slack access is deferred until 10–15 requests accumulate (to be handled by Krishna Kanta) to avoid distracting from the MVP. Netlify access is handled by Vijay (DevSecOps). Aarushi, Vijay, and Jeevan will meet Thursday to refine the form options.
+* **GenAI / AI/ML & WhatsApp Management: The GenAI WhatsApp group has ~170 members but only 10–15 attend weekly meetings. The team is planning to transition to Slack to accurately track active headcount. Likhitha needs group admin access to prune inactive volunteers. Jeevan directed her to reach out to Kirti to grant admin permissions to Likhitha and Arnau (PMs alongside Sugandha). Weekly meeting is scheduled for Wednesdays at 2:00 PM PST.
+* **Data Team: Janhavi was absent due to illness. Ruthwik dialed in briefly while stranded in a rainstorm and will text Jeevan with updates on the Data team's Scrumban workflow and GitHub grooming.
+* **DevSecOps: Ashmita is tracking weekly tasks and moving to CI/CD work this week with no blockers reported. Weekly meeting is scheduled for Thursdays at 4:00 PM PST.
+* **Volunteer Team: Bhumi and Shivani confirmed active tracking using their internal sheet. Jeevan requested an updated volunteer status report by Wednesday. Weekly meeting is scheduled for Wednesdays at 4:00 PM PST.
+* **QA: Alisha is onboarding smoothly under Nirupama and Pallavi. QA tracks tasks using a custom Excel sheet updated weekly by volunteers and reviewed on Fridays in person or via chat. Alisha noted she lacks write permissions for the QA dashboard/repo on GitHub and will submit the access form. Weekly meeting is scheduled for Fridays at 9:30 AM PST (set earlier to accommodate India-based members).
+* **Database: Srishti confirmed tracking has run smoothly for the past 6 weeks across the 5-person team, with only Nujita missing meetings. Current allocations: Hitesh and Karthik are working on the Virginia, Stockholm, and Ireland DB issues; Mohit is on CI/CD Phase 4 review; Suhas and Rahul are on GenAI search functionality. Srishti was asked to translate WhatsApp task updates onto GitHub issues. Weekly meeting is scheduled for Saturdays at 10:00 AM PST.
+* **Security: Yuvraj and Shane maintain an internal sheet and are updating GitHub. Yuvraj reported missing edit permissions on GitHub pages; Aarushi clarified that invitations were already dispatched and must be accepted via email. Weekly meeting is scheduled for Fridays at 3:00 PM PST.
+* **Business Analysts (BA) & WebApp: BA team weekly meeting is scheduled for Fridays at 2:00 PM PST. The WebApp team met earlier on Monday; Bharat reported some GitHub issues and will sync with Jeevan on a walk-through call with interested members.
+
+## 3. To Do
+
+* **Likhitha: Contact Kirti on WhatsApp to receive admin access for herself and Arnau to remove inactive members from the GenAI WhatsApp group; verify the Scrumban template on Google Drive.
+* **Aarushi: Connect with Jeevan and Vijay on Thursday to streamline the access form and resolve routing for non-AWS/GitHub access requests (Netlify, Slack).
+* **Ruthwik: Text Jeevan with status updates regarding the Data team's Scrumban workflow and GitHub task grooming.
+* **Yuvraj & Shane: Check GitHub-linked email accounts and accept the organization invitations sent by Aarushi to gain edit access to GitHub pages.
+* **Alisha: Submit the access form specifying the QA repository to obtain edit access for the GitHub QA dashboard.
+* **Bhumi & Shivani: Share the updated volunteer status report with Jeevan by Wednesday.
+* **Jeevan Deep: Schedule a run-through call with Bharat and the WebApp team regarding GitHub issues; attend each team's weekly meetings this week to review task grooming, documentation, and Scrumban adoption.
+* **All Team Leads & PMs: Mirror task details (priority, size, ETA, assigned engineer) from personal sheets onto GitHub over the weekend (due by Monday), and prepare task documentation prior to Jeevan joining their weekly calls.
+
+</details>
+
+---
+
+<details> 
 <summary>Meeting – 09/21/2026</summary>
 ## 1. Meeting Attendees
 
