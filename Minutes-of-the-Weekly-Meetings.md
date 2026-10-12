@@ -5,6 +5,83 @@ This page is designed to document the minutes of our weekly Project Management t
 
 ---
 
+<details>
+<summary>Meeting – 10/12/2026</summary>
+
+## 1. Meeting Attendees
+
+* **Jeevan Deep (Meeting Lead)**
+* **Janhavi Chavan (Data)**
+* **Durga Venkata Sai Sri Kasagana (Product Management)**
+* **Pragna (WebApp PM)**
+* **Alisha Rawat (QA)**
+* **Pallavi Sonawane (QA)**
+* **Bhumi Kakade (Volunteer Team)**
+* **Aarushi Gaikwad (DevSecOps)**
+* **Srushti Borikar (DevSecOps PM)**
+* **Arnaav Anand (GenAI)**
+* **Shreya Mishra (Business Analysts)**
+* **Srishti Shetty (Database)**
+* **Vishwanath Patil (Product Management)**
+* **Shivani Chouksey (Volunteer Team — attendance not confirmed)**
+* **Bharat (WebApp — unavailable due to travel)**
+* **Likhitha Srinivas (GenAI — absent)**
+* **Priya (Database — absent)**
+
+## 2. Topics Discussed
+
+* **QA Team — Task Tracking, Experience Letter & Volunteer Attrition:** Alisha confirmed that the QA weekly report and related issues have been updated, with some issues originating from the BA team but linked to the appropriate QA repository and parent tasks. Jeevan emphasized ensuring the GitHub links are correct. Sri Harsha, an active QA volunteer who received a full-time offer, has offered to continue contributing for the current week. Pallavi confirmed that the team can verify his contributions and timesheets before Jeevan signs the experience letter. The letter will then be sent to Kirti for signature and distribution. Three QA members reportedly left during the week, creating a potential backlog as remaining volunteers already have assigned tasks. The team reported no major blockers and expects to manage the workload internally while awaiting additional volunteers.
+
+* **Volunteer Team — Task Ownership & BA Requirements:** Bhumi reported that she had contacted Kalpana, the technical lead, to clarify whether volunteer tasks were available under the appropriate project area. Jeevan reiterated that development issues should have corresponding BA requirements, including requirements documentation and test cases captured in the BRD. Bhumi will reconnect with Kalpana to clarify the process and identify any unresolved questions. If Kalpana needs additional clarification, she should contact Jeevan directly. Bhumi expects to provide an update by Wednesday.
+
+* **Data Team — Volunteer Headcount & Responsibility Distribution:** Janhavi confirmed that the Data team has no major blockers and that the previous week's meeting was conducted by John. Jeevan emphasized distributing responsibilities evenly across team members rather than relying on one person to handle most of the work. Janhavi questioned the reported headcount of 98 volunteers, noting that her preliminary review suggested approximately 80 active members. Jeevan clarified that the figure of 98 came from the timesheets submitted by Data team members. Janhavi will cross-check the current week's timesheets, compile the inactive-member list, and send Jeevan the names by the following day so the records can be cleaned up. The review is intended to improve accountability and maintain accurate organizational membership records.
+
+* **DevSecOps — Attendance, AWS Access & PR Ownership:** Aarushi reported that the team attended the meeting, but she is waiting for the latest timesheets to resolve questions about member activity. She identified some volunteers as dormant rather than fully inactive and agreed that attendance should be monitored alongside evidence of ongoing work. Jeevan reinforced that members are expected to attend meetings and provide regular updates. An AWS access request requires clarification of the specific permissions needed before it can be escalated. Aarushi indicated that Kapil or Krishna could help determine the appropriate access level before the request is routed to Rashmi. Another pending issue involves a pull request previously associated with Naveen, who may have left; Aarushi will contact Thara or Munal to determine ownership and move it forward. Srushti Borikar introduced herself as a new project manager who joined Saayam on October 7 and is learning meeting facilitation, task allocation, tracker updates, and GitHub issue assignments from Aarushi and Asmita. Jeevan welcomed her and encouraged her to take on additional responsibilities while Aarushi is away.
+
+* **Volunteer Membership Cleanup — Inactive and Unidentified Members:** Pragna reported that she had identified approximately 30 potentially inactive members after checking the previous week's timesheets and the last four meetings, including the current meeting. Some WhatsApp participants could not be identified because their display names were replaced by phone numbers. Jeevan directed Pragna to notify members to update their names by the end of the day or the following morning. Members who remain inactive or unidentified after the notification should be removed from the group, with their phone numbers recorded in the inactive-volunteer tracking sheet. This will preserve a record of removed members and help distinguish active volunteers from those who have left or stopped participating.
+
+* **API Dependencies & MVP Scope Reduction:** Bhumi raised concerns that several API-related issues were not yet represented in the appropriate GitHub repository and that the people assigned to those issues had not been attending meetings. Jeevan explained that the organization is narrowing the initial product scope from the larger 1.0 MVP to a smaller 0.5 MVP to enable an earlier launch. Bhumi was asked to coordinate with the BA team, including Kalpana, to ensure that required API work is documented and tracked through GitHub issues. Delays in API implementation are also affecting the WebApp team's ability to progress because much of its work depends on those APIs. Jeevan requested an update by Wednesday and emphasized coordination between the BA, Volunteer, and WebApp teams.
+
+* **WebApp Team — Workload, Resource Reallocation & Transition Planning:** Pragna reported that the WebApp team had only two open issues, both nearly complete, and that some team members were ready to take on additional work. Jeevan asked her to contact Rashmi to explore whether available WebApp engineers could be reassigned to the Volunteer team, which needs additional resources to implement APIs. Pragna agreed to follow up. She also informed Jeevan that she had accepted a full-time offer and expected to continue contributing for approximately two more weeks before leaving. Jeevan congratulated her and requested a reminder about one week before her departure so that a replacement could be arranged.
+
+* **Product Management — Blockers, 0.5 MVP Priorities & Engineering Capacity:** Durga reported collecting approximately 29 blockers from Product team members, many involving features that were stalled because developers had not been assigned. Jeevan explained that the 0.5 MVP scope and its reduced feature list should guide prioritization, rather than continuing to pursue all items planned for version 1.0. He shared the relevant 0.5 MVP reference with the project managers and asked Durga to identify which issues belong to the reduced scope and coordinate with the relevant engineering and project leads. The group discussed reallocating available engineers from WebApp to the Volunteer team to accelerate API development and unblock Product features. Jeevan encouraged Product, BA, WebApp, and Volunteer PMs to communicate directly and coordinate resource assignments. Durga reported no other major team-level blockers and confirmed that attendance was generally good. The team also discussed recent lead-title changes; Jeevan clarified that title changes do not remove the expectation that leads attend weekly meetings, coordinate with PMs, and continue driving delivery.
+
+* **GenAI Team — Task Reassignment & Access Dependencies:** Arnaav Anand represented the GenAI team in Likhitha's absence. He confirmed that the tracker had been updated and that there were no major blockers currently reported. Recent task reassignment had taken place, and the team will reassess capacity to determine whether the available volunteers are appropriately allocated. Two issues appear to be waiting on access or support related to assigning engineers, potentially involving the Geospatial team. Jeevan recommended discussing the dependency with Rashmi because the required engineering ownership was unclear. Newly joined volunteers had been waiting for GitHub access for approximately two days; Jeevan advised allowing the normal 24–48-hour provisioning window before escalating.
+
+* **Business Analysts — API Microservice Dependencies & Cross-Team Coordination:** Shreya reported that the BA team had been waiting for developers to be assigned to API Microservice work for an extended period. Jeevan emphasized that the BA, WebApp, Volunteer, and Product teams need to collaborate more closely to resolve resource constraints and prioritize the reduced 0.5 MVP scope. Pragna agreed to contact Rashmi immediately for an update on engineering assignments and resource availability. Shreya clarified that some members marked inactive in the weekly report had only missed the latest meeting and were not necessarily permanently inactive; other inactive members had already been documented in the inactive-volunteer list. The team reported no additional major blockers beyond the pending developer assignments.
+
+* **Database Team — Delivery Status & New Script Requests:** Srishti reported that the Database team's tracker was current and that work on GenAI search functionality and CI/CD Phase 4 was progressing well. There were no major blockers at the time of the meeting. However, a new request had arrived for several scripts that were needed urgently. Srishti planned to coordinate with Pallavi to determine how to address the request. Priya had led the previous week's meeting and was considered active, although Jeevan requested that she attend the weekly meetings more consistently. Srishti confirmed that coordination with Pallavi, who is based in India, is currently easier on weekends.
+
+* **Organizational Accountability & Membership Records:** Across teams, Jeevan emphasized keeping the volunteer lists, timesheets, inactive-member records, and GitHub trackers accurate. Team leads were asked to distinguish between volunteers who had temporarily missed a meeting and those who had stopped contributing. Membership changes should be recorded so the organization can track departures and review associated access to AWS, GitHub, and other systems. The overarching priority remains reducing delivery bottlenecks, maintaining clear ownership, and focusing limited engineering capacity on the 0.5 MVP.
+
+## 3. To Do
+
+* **Alisha & Pallavi (QA):** Verify Sri Harsha's contributions and timesheets to support his experience letter. Coordinate with Jeevan on the letter, which will be sent to Kirti for signature and distribution.
+* **QA Team:** Redistribute the tasks of the three volunteers who left and monitor backlog growth. Escalate any workload that cannot be managed within the team.
+* **Bhumi:** Reconnect with Kalpana by Wednesday to clarify volunteer task ownership, BA requirements, BRD documentation, and test-case expectations. Ask Kalpana to contact Jeevan if further clarification is needed.
+* **Janhavi:** Cross-check the Data team's latest timesheets, finalize the list of inactive volunteers, and send Jeevan the names by the following day for membership cleanup.
+* **Data Team Leads:** Distribute responsibilities evenly across members and avoid concentrating the majority of the workload on one person.
+* **Aarushi:** Follow up on DevSecOps timesheets and review the status of dormant members. Ensure members continue attending meetings or providing regular work updates.
+* **Aarushi:** Coordinate with Kapil or Krishna to establish the AWS permissions required for the pending access request before routing it to Rashmi.
+* **Aarushi:** Contact Thara or Munal to clarify ownership and progress of the pull request previously associated with Naveen.
+* **Srushti Borikar:** Continue onboarding into DevSecOps PM responsibilities, including meeting facilitation, task assignment, tracker maintenance, and GitHub updates. Help maintain continuity while Aarushi is away.
+* **Pragna:** Notify potentially inactive or unidentified WhatsApp members to update their display names by the end of the day or the following morning. Record phone numbers in the inactive-volunteer sheet and remove members who remain inactive or unidentified after notification.
+* **Bhumi & Kalpana / BA Team:** Ensure API requirements and related development work are represented by appropriate GitHub issues and linked to the necessary BA documentation. Provide Jeevan with an update by Wednesday.
+* **Pragna:** Contact Rashmi about the WebApp team's limited open workload and explore transferring available engineers to the Volunteer team for API development.
+* **Pragna:** Remind Jeevan approximately one week before her planned departure so that a replacement can be arranged.
+* **Durga & Product Team:** Review the shared 0.5 MVP scope, identify the in-scope issues among the reported blockers, and coordinate with engineering teams to prioritize those items.
+* **Durga, Pragna, Bhumi & Relevant PMs:** Coordinate resource allocation across Product, WebApp, BA, and Volunteer teams to resolve developer shortages and API dependencies.
+* **Arnaav:** Review the two GenAI issues involving access or engineering dependencies and follow up with Rashmi regarding Geospatial or other required engineering support. Reassess team capacity after the recent task reassignment.
+* **GenAI Team:** Allow 24–48 hours for GitHub access provisioning for newly onboarded volunteers before escalating delays.
+* **Pragna & Shreya:** Coordinate with Rashmi to obtain an update on pending API Microservice developer assignments and share relevant information across the PM group.
+* **Srishti:** Coordinate with Pallavi regarding the newly requested urgent scripts and continue monitoring GenAI search and CI/CD Phase 4 work.
+* **Srishti:** Remind Priya to attend weekly Database meetings consistently and continue contributing to team reporting.
+* **All Team Leads & Project Managers:** Maintain accurate GitHub issues, weekly reports, timesheets, and inactive-volunteer records. Prioritize work aligned with the 0.5 MVP, coordinate resource transfers where necessary, and document volunteer departures to support access reviews.
+
+</details>
+
+---
+
 <details> 
 <summary>Meeting – 09/28/2026</summary>
 ## 1. Meeting Attendees
