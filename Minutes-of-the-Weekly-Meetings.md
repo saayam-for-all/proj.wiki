@@ -23,8 +23,6 @@ This page is designed to document the minutes of our weekly Project Management t
 * **Shreya Mishra (Business Analysts)**
 * **Srishti Shetty (Database)**
 * **Vishwanath Patil (Product Management)**
-* **Shivani Chouksey (Volunteer Team — attendance not confirmed)**
-* **Bharat (WebApp — unavailable due to travel)**
 * **Likhitha Srinivas (GenAI — absent)**
 * **Priya (Database — absent)**
 
