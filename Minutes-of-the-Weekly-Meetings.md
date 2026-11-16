@@ -6,6 +6,410 @@ This page is designed to document the minutes of our weekly Project Management t
 ---
 
 <details>
+<summary>Meeting – 11/16/2026</summary>
+## 1. Meeting Attendees
+
+-   **Jeevan Deep (Meeting Lead)**
+-   **Jaswin Sri Raj**
+-   **Kinza Batool**
+-   **Ruthwik Dhaipulle (Geospatial)**
+-   **Arav Vashisht (Data / Communications transition)**
+-   **Swetha Somasundaran (Geospatial)**
+-   **Srushti Borikar (DevSecOps PM)**
+-   **Srishti Shetty (Database)**
+-   **Alisha Rawat (QA)**
+-   **Pallavi Sonawane (QA)**
+-   **Bhumi Kakade (Volunteer Team)**
+-   **Yuvraj Bhagat**
+-   **Varsha**
+-   **Arnaav Anand (GenAI)**
+-   **Shreya Mishra (Business Analysts)**
+-   **Nachiketa Natraj Rao (Business Analysts)**
+
+## 2. Topics Discussed
+
+-   **Data Team --- Leadership Transition and PM Handover:** Jeevan
+    confirmed that Janhavi's final day with the organization was that
+    day. Arav, who had been coordinating both Data and Communications
+    activities, was asked to focus on Data and gradually transition into
+    the Data PM role. Ruthwik was asked to mentor Arav, explain the
+    team's PM responsibilities and support the handover. Jeevan planned
+    to speak with Sugandha about finding a separate PM for Social Media
+    and Communications.
+
+-   **Geospatial --- Task Tracking, Kanban Board and Delivery
+    Visibility:** Ruthwik reported that the team had begun using a
+    Kanban board and had separated active tasks from completed pull
+    requests. Most tasks appeared to have owners, but the GitHub records
+    needed to be checked and updated with Tanmay. Jeevan asked Ruthwik
+    to ensure that task ownership, progress and supporting details were
+    reflected in GitHub rather than remaining only in a separate
+    tracker. Shweta was asked to help Ruthwik with the updates, and
+    Ruthwik was asked to confirm a pending AWS deployment-verification
+    item with Tanmay and provide details by the end of the day.
+
+-   **Geospatial --- Mentoring and Team Capacity:** Jeevan asked Ruthwik
+    to mentor Swetha and gradually delegate responsibilities so that she
+    could independently manage more of the team's work. The team had
+    recently added volunteers who were still completing onboarding
+    tasks. The immediate priority was to make the team's work, ownership
+    and progress visible in the shared GitHub boards.
+
+-   **GitHub Access --- Pending Requests:** Swetha said she had
+    requested GitHub access the previous Thursday but had not received
+    it. Srushti said Aarushi normally handled access requests promptly
+    and agreed to follow up. Jeevan asked Swetha to check again and post
+    in the PM group if access was still unavailable. The discussion
+    reinforced that access requests should be resolved promptly and
+    followed up through the appropriate PM contacts.
+
+-   **Volunteer Offboarding --- Access Removal:** Srushti raised a
+    concern that former volunteers may retain access to organizational
+    systems months after leaving. Jeevan agreed that the issue needed to
+    be addressed but parked the detailed solution for follow-up in the
+    group. He noted that he had already spoken with Kirti and that the
+    PM group should develop a proposed approach before taking it to HR.
+
+-   **Database --- Membership and Meeting Availability:** Srishti
+    confirmed that Priya Shah was no longer active because the team's
+    Saturday meeting schedule conflicted with her availability; Priya
+    had asked whether she could move to a team that met on weekdays.
+    Priya Tripathi was contributing and had completed the weekly report,
+    although she missed this meeting because of an interview. Jeevan
+    asked that the reporting sheet remain updated.
+
+-   **QA --- Volunteer Access Blocker and Delivery Planning:** Alisha
+    confirmed that QA meeting minutes were being updated. Pallavi
+    reported that a QA volunteer, Kamlesh, was still waiting for access
+    after submitting a request on Thursday. Jeevan said he would review
+    the outstanding issues and work on expected delivery dates for
+    features during the week. The QA team was asked to continue raising
+    questions in the PM group.
+
+-   **Volunteer Team --- API Priorities and Task Allocation:** Bhumi
+    reported good progress, with API tasks remaining the team's main
+    priority and the task list updated. There were no major blockers,
+    although two volunteers still needed tasks. Bhumi expected Kalpana
+    to create or assign suitable work for them. Jeevan also noted that
+    Aria did not appear to be active and would monitor the situation.
+
+-   **DevSecOps --- Access Ownership and Offboarding Coordination:**
+    Srushti reported no major delivery blockers. She clarified that
+    Brunal and Emmanuel were the technical leads, while Kapil managed
+    AWS access-related matters with support from Krishna Sharma. The
+    team reiterated the need for a consistent process to remove access
+    when volunteers leave.
+
+-   **Team with Authentication Dependency --- Status and Onboarding:**
+    Yuvraj reported that the team was progressing but was waiting for an
+    update from the Development team on the authentication-page setup.
+    He agreed to follow up with Vijay and update the blocker in the
+    shared sheet. Varsha said she had been attending team calls for
+    several weeks and was becoming familiar with the team's
+    responsibilities.
+
+-   **GenAI --- Cross-Team Dependencies and Issue Follow-Up:** Arnaav
+    reported no major internal blockers but identified issues waiting on
+    DevSecOps and Geospatial support. One issue had reportedly been
+    waiting for approximately two weeks. Jeevan asked Arnaav to tag the
+    relevant PMs, including Aarushi and Srushti for DevSecOps and
+    Ruthwik for Geospatial, and to share the corresponding GitHub issue
+    links. Arnaav also needed to clarify the status of issues with
+    Likhitha and Nikita, confirm whether new volunteers had received
+    GitHub access, and reassess the request for additional engineers
+    against the team's available capacity. An update was requested by
+    Wednesday end of day.
+
+-   **Core / Repository Maintenance --- Lead Transition and PR
+    Cleanup:** Jaswin reported that Ashwant was leaving and that Gaurav
+    was acting as temporary lead until a replacement was identified. The
+    team planned to clean up the repository and pull requests and
+    address branch-related issues in the core repository. Jeevan asked
+    Jaswin to coordinate with Siddharth, confirm a specific date for the
+    cleanup session, and post it in the group by the end of the day.
+
+-   **Business Analysts --- Front-End, QA and Product Dependencies:**
+    Shreya reported blockers requiring two front-end developers and two
+    QA resources, along with a dependency on the Micro Request team and
+    pending direction from Product. Jeevan asked Shreya and Nachiketa to
+    post the relevant issue numbers in the group and contact the
+    appropriate owners: Vanya or Bharat for front-end support, and
+    Pallavi and/or Alisha for QA support. The objective was to make the
+    dependencies visible and obtain responses from the responsible
+    teams.
+
+-   **Product Management --- Follow-Up Required:** The Product
+    representatives expected for the review were unavailable, so the
+    team-level Product update was deferred. Jeevan indicated that he
+    would return to the Product items separately.
+
+## 3. To Do
+
+-   **Ruthwik:** Continue mentoring Arav through the Data PM handover
+    and help him understand the team's operating responsibilities.
+-   **Arav:** Focus on the Data team transition and coordinate with
+    Ruthwik during the handover.
+-   **Jeevan:** Speak with Sugandha about identifying a dedicated PM for
+    Social Media and Communications.
+-   **Ruthwik:** Update Geospatial tasks, owners, progress and completed
+    PR information in GitHub; coordinate with Tanmay to verify the
+    records.
+-   **Ruthwik and Swetha:** Work together to complete the Geospatial
+    board and documentation updates.
+-   **Ruthwik:** Confirm the pending AWS deployment-verification status
+    with Tanmay and provide a detailed update by the end of the day.
+-   **Swetha:** Recheck GitHub access and post in the PM group if the
+    access is still unavailable.
+-   **Srushti:** Follow up with Aarushi on Swetha's pending GitHub
+    access request.
+-   **Jeevan, Srushti and the PM group:** Develop a proposed volunteer
+    offboarding/access-removal process, discuss it in the group, and
+    coordinate with HR after an approach is agreed.
+-   **Srishti:** Keep the Database weekly report current and coordinate
+    any team reassignment request for Priya Shah as needed.
+-   **Pallavi / QA:** Follow up with Aarushi on Kamlesh's pending access
+    request and confirm once access is granted.
+-   **Jeevan:** Review open issues and provide expected feature delivery
+    dates during the week.
+-   **Bhumi:** Coordinate with Kalpana to assign tasks to the two
+    Volunteer team members who currently need work.
+-   **Yuvraj:** Follow up with Vijay on the authentication-page setup
+    and update the blocker in the shared status sheet.
+-   **Arnaav:** Contact Aarushi and Srushti about the long-running
+    DevSecOps dependency; include the relevant GitHub issue links.
+-   **Arnaav:** Contact Ruthwik regarding the Geospatial dependency and
+    clarify the required engineering support.
+-   **Arnaav:** Check unresolved GenAI issue details with Likhitha and
+    Nikita, verify new-joiner GitHub access, and reassess the request
+    for additional engineers.
+-   **Arnaav:** Update the GenAI tracker and provide the outstanding
+    issue/dependency status by Wednesday end of day.
+-   **Jaswin:** Coordinate with Siddharth, confirm the date for the
+    repository and PR cleanup session, and post the date in the group by
+    the end of the day.
+-   **Shreya and Nachiketa:** Post the BA blocker/issue numbers in the
+    PM group and contact Vanya or Bharat for front-end support.
+-   **Shreya and Nachiketa:** Contact Pallavi and/or Alisha to obtain QA
+    support for the identified BA issues.
+-   **Product PMs:** Provide the pending Product direction for the Micro
+    Request dependency and follow up on the deferred Product status
+    review.
+-   **All Team PMs:** Keep GitHub issues, Kanban boards, weekly reports
+    and blocker notes current, with clear owners and next steps.
+
+</details>
+
+---
+
+<details>
+<summary>Meeting – 11/9/2026</summary>
+## 1. Meeting Attendees
+
+-   **Jeevan Deep (Meeting Lead)**
+-   **Ruthwik Dhaipulle (Geospatial)**
+-   **Arav Vashisht**
+-   **Arya Monani (new PM / Volunteer Team transition)**
+-   **Arnaav Anand (GenAI)**
+-   **Bhumi Kakade (Volunteer Team)**
+-   **Pallavi Sonawane (QA)**
+
+## 2. Topics Discussed
+
+-   **New PM Introduction and Team Placement:** Arya Monani introduced
+    himself as a PMP-certified project manager with approximately 4.5
+    years of experience across e-commerce and utilities in India, Norway
+    and the US, and a master's degree in Information Systems and Data
+    Science. Jeevan shared the weekly reporting sheet with him and
+    discussed his initial team placement.
+
+-   **Geospatial Team --- Operating Process and Active Roster:** Ruthwik
+    reported that the Geospatial team was still establishing its
+    operating structure. He was introducing task tracking and processes
+    similar to those used by the Data team and working with Shreta on
+    improving repository documentation so new volunteers could find the
+    information they needed. The team had approximately 6--8 people at
+    the time. Jeevan emphasized that maintaining the active-volunteer
+    list was the PM's responsibility and asked Ruthwik to gather names
+    through meetings, polls or team chat, reconcile them with meeting
+    minutes, and update the sheet by the end of the day.
+
+-   **GenAI --- Weekly Report Submission:** Arnaav said Likhitha was
+    preparing the GenAI report. Jeevan asked that it be submitted as
+    soon as possible rather than waiting until the end of the day if it
+    was already being prepared.
+
+-   **Volunteer Team --- PM Replacement and Handover:** Jeevan said
+    Shivani had left the organization, with November 4 referenced as her
+    last day, and asked Arya to contact Bhumi about joining the
+    Volunteer team and taking on PM responsibilities. Bhumi was
+    identified as the person who could help Arya understand the team and
+    its work.
+
+-   **Data Team --- Upcoming Leadership Handover:** Ruthwik relayed that
+    Janhavi expected to leave soon and that the Data team would need
+    someone to take over. Jeevan said he would speak with Janhavi and
+    arrange the transition.
+
+-   **QA --- GitHub Repository and Pull-Request Permissions:** Pallavi
+    asked how a QA volunteer could obtain permission to open a pull
+    request into the Development repository. Jeevan clarified that
+    access to the QA repository should support QA pull requests, but
+    access to a different team's repository requires a separate request.
+    Pallavi was asked to identify the destination team/repository and
+    have the volunteer complete the access-request sheet. The relevant
+    PMs, including Aarushi and Srushti, were identified as contacts for
+    access coordination.
+
+-   **Next Meeting Expectations:** Jeevan noted that the next meeting
+    would include a more complete review of the status sheet, blockers
+    and team updates. He expected PMs to have their cameras on where
+    possible and planned to share his screen to review the tracker
+    together.
+
+## 3. To Do
+
+-   **Ruthwik:** Compile the names of active Geospatial volunteers and
+    update the weekly sheet by the end of the day.
+-   **Ruthwik:** Continue establishing Geospatial task tracking and
+    repository documentation to support current members and new joiners.
+-   **Arnaav / Likhitha:** Submit the outstanding GenAI weekly report as
+    soon as possible.
+-   **Arya:** Contact Bhumi and begin the handover into the Volunteer
+    team, taking over the PM responsibilities associated with Shivani's
+    departure.
+-   **Bhumi:** Support Arya's onboarding and explain the Volunteer
+    team's responsibilities and current work.
+-   **Jeevan:** Speak with Janhavi and arrange coverage for the Data
+    team leadership transition.
+-   **Pallavi:** Confirm which repository/team the QA volunteer needs
+    access to and ensure the correct access request is submitted.
+-   **Aarushi / Srushti and the relevant PMs:** Review and process the
+    repository access request once the required details are provided.
+-   **All PMs:** Prepare current status updates and blockers for the
+    next meeting's shared-screen tracker review.
+</details>
+
+---
+
+<details>
+<summary>Meeting – 11/2/2026</summary>
+## 1. Meeting Attendees
+
+-   **Jeevan Deep (Meeting Lead)**
+-   **Srishti Shetty (Database)**
+-   **Alisha Rawat (QA)**
+-   **Yuvraj Bhagat**
+-   **Likhitha Srinivas**
+-   **Janhavi Chavan (Data)**
+-   **Srushti (team affiliation not fully clear in the transcription)**
+-   **Swetha Somasundaran**
+-   **Varsha**
+-   **Ruthwik Dhaipulle (Geospatial)**
+-   **Bhumi Kakade (Volunteer / Geospatial coordination)**
+-   **Priya T**
+-   **Arav Vashisht**
+-   **Aarushi Gaikwad**
+
+## 2. Topics Discussed
+
+-   **Weekly Reporting --- Missing Team Updates:** Jeevan reviewed the
+    weekly status sheet and noted that several teams had not completed
+    their updates. Yuvraj acknowledged that the report had been missed
+    repeatedly and agreed to complete it. Likhitha explained that she
+    had missed the previous meeting and would obtain the minutes from
+    the team leads before updating the sheet. Jeevan asked the relevant
+    teams to complete the current week's report by the end of the day so
+    he could review it.
+
+-   **Active Volunteer Reporting --- Data, BA and DevSecOps:** Jeevan
+    asked the Data and BA teams, which have larger volunteer groups, and
+    DevSecOps to record the names of active engineers rather than
+    reporting only headcount. The active list should include people who
+    are contributing through GitHub even if they have a valid reason for
+    missing a meeting. PMs should use meeting attendance, direct updates
+    and GitHub activity to validate participation, then reconcile the
+    list against submitted timesheets.
+
+-   **Geospatial and Communications Team Formation:** Janhavi reported
+    that volunteers were moving from Data into Geospatial and
+    Communications, with approximately 6--7 people expected to move into
+    each team. Ruthwik was coordinating Geospatial meetings and
+    beginning to establish team processes. Bhumi noted that attendance
+    and coordination were challenges. Jeevan asked Bhumi and Ruthwik to
+    coordinate on identifying the volunteers who had moved and to
+    improve meeting participation and team management.
+
+-   **Geospatial PM Ownership and Onboarding:** Jeevan clarified that
+    Ruthwik should focus on managing Geospatial rather than managing
+    multiple teams. Swetha was asked to work with Ruthwik, who would
+    help her understand the team's responsibilities and day-to-day
+    processes. The arrangement would be reviewed as the team grew and
+    additional volunteers transitioned from Data.
+
+-   **Database Team --- Priya's Availability and Coverage:** Srishti
+    reported that Priya Shah had been less available over the preceding
+    one or two weeks because of scheduling constraints, particularly the
+    team's weekend meeting schedule. Priya Tripathi had recently joined
+    and had attended the previous weekly meeting. Jeevan asked Srishti
+    to give Priya Shah specific responsibilities and assess whether she
+    could continue contributing; if not, a move to Marketing or
+    Communications could be considered. Srishti agreed to provide
+    updates in the group.
+
+-   **Unassigned PMs and Team Placement:** Swetha said she had not yet
+    received a team assignment. Jeevan directed her to connect with
+    Ruthwik for Geospatial onboarding. Arav also said he was unsure of
+    his assignment; Janhavi agreed to contact him and clarify the
+    expected team placement.
+
+-   **Data Team Leadership Transition:** Janhavi explained that some
+    Data volunteers were moving to other teams and that Ruthwik was
+    already helping with Geospatial. The discussion also covered the
+    need to ensure that the active volunteer list and team
+    responsibilities remained clear as people transitioned between
+    teams.
+
+-   **Attendance and Timesheet Reference Sheet:** Aarushi asked about
+    missing timesheet/attendance form responses in the PM group. Jeevan
+    acknowledged that he had not forwarded the latest sheet and
+    committed to sharing the updated Q3 sheet by Wednesday, once it
+    became available.
+
+## 3. To Do
+
+-   **All Team PMs / Leads:** Complete the outstanding weekly
+    status-sheet updates by the end of the day.
+-   **Yuvraj:** Complete the overdue weekly report and ensure future
+    reports are submitted before the coordination meeting.
+-   **Likhitha:** Obtain the previous meeting minutes from the relevant
+    leads and update the current weekly report.
+-   **Janhavi, Data and BA PMs:** Record the names of active engineers
+    in the weekly sheet, not just the total headcount.
+-   **DevSecOps PMs:** Add the names of active volunteers to the sheet
+    and reconcile them with timesheets and work updates.
+-   **All PMs:** Count volunteers as active when they are demonstrably
+    contributing through GitHub, even if they have an approved reason
+    for missing a meeting.
+-   **Ruthwik:** Maintain the Geospatial active-volunteer list and
+    coordinate onboarding and team processes.
+-   **Bhumi and Ruthwik:** Coordinate on the volunteers transitioning
+    from Data to Geospatial and improve meeting participation and
+    follow-through.
+-   **Swetha:** Contact Ruthwik and begin onboarding with the Geospatial
+    team.
+-   **Janhavi:** Contact Arav and clarify his team assignment and
+    immediate next steps.
+-   **Srishti:** Assign Priya Shah clear responsibilities, assess her
+    availability, and post any required team changes or support requests
+    in the group.
+-   **Jeevan:** Share the updated Q3 attendance/timesheet sheet with the
+    PM group by Wednesday, once received.
+
+</details>
+
+---
+
+<details>
 <summary>Meeting – 10/12/2026</summary>
 
 ## 1. Meeting Attendees
